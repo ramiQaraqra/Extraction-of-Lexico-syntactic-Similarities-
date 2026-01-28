@@ -1,0 +1,595 @@
+X alleviate Y	X help Y	0.0	1
+X cause Y	Y follow X	0.0	1
+X occur after Y	Y cause X	0.0	1
+X contribute to Y	X associate with Y	0.0	1
+X associate with Y	Y present with X	0.0	1
+X cause Y	Y produce by X	0.0	1
+X accompany Y	Y cause X	0.0	1
+X relieve with Y	Y alleviate X	0.0	1
+X administer during Y	X use during Y	0.0	1
+X develop from Y	Y cause X	0.0	1
+X attribute to Y	Y produce X	0.0	1
+X develop in Y	Y affect with X	0.0	1
+X cause Y	Y occur during X	0.0	1
+X accompany with Y	Y accompany X	0.11177678733598179	1
+X cause Y	X imply Y	0.0	1
+X associate with Y	Y accompany X	0.13083887665195928	1
+X develop Y	Y affect X	0.0	1
+X cause Y	X aggravate Y	0.0	1
+X associate with Y	X progress to Y	0.0	1
+X associate with Y	X attend with Y	0.03857135679584789	1
+X accompany by Y	Y accompany X	0.10343033769171246	1
+X accompany by Y	X develop with Y	0.0	1
+X achieve with Y	Y be for X	0.0	1
+X affect by Y	Y kill X	0.0	1
+X afford by Y	X provide by Y	0.0	1
+X cause Y	X give to Y	0.0	1
+X result from Y	X attribute to Y	0.0	1
+X attribute to Y	Y cause X	0.0	1
+X associate with Y	X develop into Y	0.0	1
+X accompany by Y	X present with Y	0.0	1
+X manifest as Y	X associate with Y	0.0	1
+X cause Y	X induce Y	0.0	1
+X result in Y	Y cause X	0.0	1
+X complicate with Y	X associate with Y	0.0	1
+X produce Y	X aggravate Y	0.0	1
+X alleviate Y	Y manage with X	0.0	1
+X complicate Y	X accompany Y	0.0	1
+X cause Y	X accompany by Y	0.0	1
+X cause Y	X mean Y	0.0	1
+X accompany Y	Y follow by X	0.0	1
+X result in Y	Y accompany X	0.0	1
+X transmit to Y	X affect Y	0.0	1
+X present as Y	Y associate with X	0.0	1
+X affect with Y	Y occur in X	0.0	1
+X associate with Y	X accompany by Y	0.055496981152838326	1
+X administer to Y	X be in Y	0.0	1
+X see in Y	Y cause X	0.0	1
+X affect by Y	Y involve X	0.0	1
+X associate with Y	X occur with Y	0.0	1
+X compose of Y	X base on Y	0.0	1
+X base on Y	X prepare from Y	0.0	1
+X indicate Y	X associate with Y	0.0	1
+X achieve with Y	Y require for X	0.0	1
+X associate with Y	Y cause by X	0.0	1
+X require for Y	Y achieve with X	0.0	1
+X imply Y	X cause Y	0.0	1
+X alternate with Y	Y follow by X	0.0	1
+X respond to Y	Y alleviate X	0.0	1
+X accompany with Y	X associate with Y	0.03060507407720047	1
+X alleviate Y	X use for Y	0.0	1
+X associate with Y	Y occur with X	0.0	1
+X give Y	X cause Y	0.0	1
+X precipitate Y	X cause Y	0.0	1
+X administer during Y	X use in Y	0.0	1
+X prescribe for Y	X afford Y	0.0	1
+X associate with Y	X present as Y	0.0	1
+X affect Y	X occur in Y	0.0	1
+X characterize by Y	X appear as Y	0.0	1
+X achieve with Y	Y be in X	0.0	1
+X give to Y	X cause Y	0.0	1
+X cause Y	X accompany with Y	0.0	1
+X affect Y	Y have X	0.0	1
+X alleviate Y	X control Y	0.0	1
+X eradicate Y	Y affect by X	0.0	1
+X cause Y	X precede by Y	0.0	1
+X mean Y	X accompany by Y	0.0	1
+X accompany Y	X associate with Y	0.1308388766519592	1
+X associate with Y	X manifest as Y	0.0	1
+X induce by Y	Y cause X	0.0	1
+X attribute to Y	Y associate with X	0.06139369103445824	1
+X produce Y	Y attribute to X	0.0	1
+X be in Y	Y cause X	0.0	1
+X attack with Y	X suffer from Y	0.0	1
+X cause Y	X begin as Y	0.0	1
+X affect by Y	Y prevent X	0.0	1
+X affect Y	Y affect by X	0.10423451372626497	1
+X cause by Y	Y aggravate X	0.0	1
+X complicate with Y	Y associate with X	0.0	1
+X mean Y	Y accompany X	0.0	1
+X attack Y	X affect Y	0.05806881810368192	1
+X suggest Y	Y cause X	0.0	1
+X develop with Y	X associate with Y	0.0	1
+X affect in Y	Y affect X	0.13104388574744963	1
+X involve Y	Y affect in X	0.0	1
+X develop with Y	Y associate with X	0.0	1
+X attribute to Y	X be in Y	0.0	1
+X provide Y	X afford Y	0.0	1
+X achieve with Y	Y afford X	0.03523789130929779	1
+X cause Y	Y result in X	0.0	1
+X relieve Y	X alleviate Y	0.0	1
+X produce Y	Y achieve with X	0.0	1
+X result from Y	X cause Y	0.0	1
+X respond to Y	X affect by Y	0.0	1
+X administer for Y	X be in Y	0.0	1
+X affect Y	Y be with X	0.0	1
+X afford Y	X indicate for Y	0.0	1
+X relate to Y	Y associate with X	0.0	1
+X aggravate Y	Y cause by X	0.0	1
+X give for Y	X alleviate Y	0.0	1
+X accompany by Y	X accompany Y	0.10343033769171246	1
+X induce Y	Y cause by X	0.0	1
+X control with Y	Y alleviate X	0.0	1
+X give before Y	X administer before Y	0.0	1
+X make from Y	X base on Y	0.0	1
+X use during Y	X administer during Y	0.0	1
+X associate with Y	Y present as X	0.0	1
+X associate with Y	X increase Y	0.0	1
+X alleviate Y	X be in Y	0.0	1
+X occur from Y	Y cause X	0.0	1
+X kill by Y	X affect by Y	0.0	1
+X associate with Y	Y follow X	0.0	1
+X cause Y	Y cause by X	0.0	1
+X follow Y	Y cause X	0.0	1
+X accompany with Y	X accompany by Y	0.11037268880786273	1
+X associate Y	X cause Y	0.0	1
+X develop Y	X associate with Y	0.0	1
+X attribute to Y	X result from Y	0.0	1
+X affect by Y	Y attack X	0.022154851247945036	1
+X accompany by Y	Y produce X	0.0	1
+X present with Y	X associate with Y	0.0	1
+X be against Y	Y affect by X	0.0	1
+X associate with Y	Y imply X	0.0	1
+X alternate with Y	Y alternate with X	0.0	1
+X accompany Y	Y accompany with X	0.1117767873359818	1
+X mask Y	X alleviate Y	0.0	1
+X develop with Y	X accompany by Y	0.0	1
+X administer to Y	X use for Y	0.0	1
+X predispose to Y	X cause Y	0.0	1
+X follow by Y	Y accompany by X	0.0	1
+X suggest Y	Y accompany by X	0.0	1
+X contribute to Y	X cause Y	0.0	1
+X accompany Y	Y result in X	0.0	1
+X accompany Y	X occur in Y	0.0	1
+X associate with Y	X begin as Y	0.0	1
+X afford Y	X recommend for Y	0.0	1
+X cause Y	Y accompany X	0.0	1
+X develop Y	X cause Y	0.0	1
+X attend with Y	X associate with Y	0.03857135679584788	1
+X require Y	Y administer for X	0.0	1
+X accompany Y	Y occur with X	0.0	1
+X confine to Y	X affect Y	0.0	1
+X occur with Y	Y accompany X	0.0	1
+X trigger Y	X cause Y	0.0	1
+X accompany by Y	Y see in X	0.0	1
+X afford Y	X use for Y	0.0	1
+X associate with Y	X develop with Y	0.0	1
+X produce Y	X accompany Y	0.0	1
+X cause Y	X result in Y	0.0	1
+X cause Y	Y result from X	0.0	1
+X mean Y	X associate with Y	0.0	1
+X occur during Y	Y cause X	0.0	1
+X associate with Y	Y relate to X	0.0	1
+X use for Y	X afford Y	0.0	1
+X alleviate Y	X reduce Y	0.0	1
+X relate to Y	X attribute to Y	0.0	1
+X provide Y	Y achieve with X	0.0	1
+X attack Y	X occur in Y	0.0	1
+X occur during Y	X associate with Y	0.0	1
+X act as Y	Y include X	0.0	1
+X bring Y	X afford Y	0.0	1
+X alternate with Y	X follow by Y	0.0	1
+X cause Y	X follow by Y	0.0	1
+X find in Y	X associate with Y	0.0	1
+X control Y	X alleviate Y	0.0	1
+X accompany Y	Y accompany by X	0.10343033769171246	1
+X accompany Y	X suggest Y	0.0	1
+X administer with Y	X combine with Y	0.0	1
+X manifest by Y	Y associate with X	0.0	1
+X associate with Y	X mean Y	0.0	1
+X respond to Y	Y administer for X	0.0	1
+X associate with Y	Y occur from X	0.0	1
+X produce by Y	X associate with Y	0.0	1
+X alleviate Y	X mask Y	0.0	1
+X associate with Y	X attribute to Y	0.06139369103445823	1
+X achieve with Y	Y use for X	0.0	1
+X alternate with Y	Y give to X	0.0	1
+X administer for Y	Y respond to X	0.0	1
+X administer during Y	X use for Y	0.0	1
+X cause Y	X attend with Y	0.0	1
+X follow Y	X attribute to Y	0.0	1
+X offer Y	Y achieve with X	0.0	1
+X cause Y	X develop Y	0.0	1
+X manage with Y	Y alleviate X	0.0	1
+X provide Y	X induce Y	0.0	1
+X associate with Y	X find in Y	0.0	1
+X attack with Y	X have Y	0.0	1
+X give for Y	X administer for Y	0.0	1
+X eliminate Y	Y affect by X	0.0	1
+X be of Y	X have Y	0.0	1
+X complicate Y	X cause Y	0.0	1
+X associate with Y	X manifest by Y	0.0	1
+X administer for Y	Y require X	0.0	1
+X relieve by Y	Y alleviate X	0.0	1
+X give Y	Y achieve with X	0.0	1
+X alleviate Y	Y treat with X	0.0	1
+X affect Y	Y affect in X	0.1310438857474496	1
+X attribute to Y	X relate to Y	0.0	1
+X give to Y	Y alternate with X	0.0	1
+X alleviate Y	Y treat by X	0.0	1
+X affect Y	Y develop X	0.0	1
+X follow Y	Y accompany X	0.0	1
+X refer to Y	Y associate with X	0.0	1
+X accompany by Y	X occur with Y	0.0	1
+X administer for Y	X recommend for Y	0.0	1
+X decrease Y	X alleviate Y	0.0	1
+X contribute to Y	Y associate with X	0.0	1
+X indicate Y	Y associate with X	0.0	1
+X relieve Y	X administer for Y	0.0	1
+X cause Y	X accompany Y	0.0	1
+X come with Y	X accompany by Y	0.0	1
+X begin as Y	Y associate with X	0.0	1
+X use for Y	X administer during Y	0.0	1
+X present with Y	X accompany by Y	0.0	1
+X associate with Y	X suggest Y	0.0	1
+X afford by Y	Y give X	0.0	1
+X obtain with Y	Y afford X	0.0	1
+X affect with Y	Y affect X	0.06652577052599952	1
+X use in Y	X administer during Y	0.0	1
+X cause Y	X produce Y	0.0	1
+X associate with Y	Y accompany by X	0.05549698115283833	1
+X have Y	X be of Y	0.0	1
+X follow Y	X associate with Y	0.0	1
+X achieve with Y	Y produce X	0.0	1
+X provide by Y	X afford by Y	0.0	1
+X associate with Y	Y contribute to X	0.0	1
+X associate with Y	Y occur in X	0.0	1
+X be in Y	X administer for Y	0.0	1
+X occur in Y	X accompany Y	0.0	1
+X associate with Y	X relate to Y	0.0	1
+X result in Y	X accompany by Y	0.0	1
+X have Y	Y affect X	0.0	1
+X occur with Y	X accompany Y	0.0	1
+X cause Y	X give Y	0.0	1
+X accompany Y	X produce Y	0.0	1
+X cause by Y	X attribute to Y	0.0	1
+X include Y	Y act as X	0.0	1
+X offer Y	X afford Y	0.0	1
+X manifest as Y	X cause Y	0.0	1
+X follow by Y	Y accompany X	0.0	1
+X cause Y	Y relate to X	0.0	1
+X occur with Y	X accompany by Y	0.0	1
+X follow by Y	X accompany by Y	0.0	1
+X start with Y	X cause Y	0.0	1
+X accompany by Y	X follow Y	0.0	1
+X result in Y	X associate with Y	0.0	1
+X cause Y	Y occur from X	0.0	1
+X administer for Y	X reduce Y	0.0	1
+X associate with Y	X complicate with Y	0.0	1
+X occur with Y	X cause Y	0.0	1
+X develop into Y	X associate with Y	0.0	1
+X administer for Y	X require for Y	0.0	1
+X associate with Y	Y see in X	0.0	1
+X show Y	Y occur in X	0.0	1
+X attack Y	X involve Y	0.0	1
+X accompany by Y	X come with Y	0.0	1
+X associate with Y	X occur from Y	0.0	1
+X alleviate Y	Y control with X	0.0	1
+X associate with Y	Y manifest by X	0.0	1
+X administer for Y	X relieve Y	0.0	1
+X cause Y	X present with Y	0.0	1
+X associate with Y	Y define as X	0.0	1
+X aggravate Y	X produce Y	0.0	1
+X cause Y	Y see in X	0.0	1
+X afford Y	X produce Y	0.0	1
+X alleviate Y	X relieve Y	0.0	1
+X give to Y	X administer to Y	0.0	1
+X administer for Y	X need for Y	0.0	1
+X accompany by Y	Y associate with X	0.05549698115283835	1
+X affect Y	X involve Y	0.0	1
+X cause by Y	Y cause X	0.0	1
+X cause Y	X complicate Y	0.0	1
+X be in Y	X affect Y	0.0	1
+X associate with Y	Y mean X	0.0	1
+X cause by Y	Y induce X	0.0	1
+X accompany with Y	Y associate with X	0.030605074077200475	1
+X imply Y	Y associate with X	0.0	1
+X achieve with Y	Y provide X	0.0	1
+X cause Y	Y develop from X	0.0	1
+X cause Y	X associate Y	0.0	1
+X base on Y	X contain Y	0.0	1
+X result in Y	X cause Y	0.0	1
+X occur after Y	Y associate with X	0.0	1
+X predispose to Y	Y associate with X	0.0	1
+X accompany Y	X occur with Y	0.0	1
+X associate with Y	X see in Y	0.0	1
+X aggravate Y	X cause Y	0.0	1
+X administer for Y	X give for Y	0.0	1
+X provide Y	Y afford by X	0.0	1
+X help Y	X administer for Y	0.0	1
+X produce Y	X cause Y	0.0	1
+X combine with Y	X administer with Y	0.0	1
+X relate to Y	X associate with Y	0.0	1
+X herald by Y	X associate with Y	0.0	1
+X administer for Y	X order for Y	0.0	1
+X prescribe for Y	Y achieve with X	0.0	1
+X affect with Y	Y develop in X	0.0	1
+X cause Y	Y occur with X	0.0	1
+X produce Y	Y accompany X	0.0	1
+X produce Y	X accompany by Y	0.0	1
+X follow by Y	Y associate with X	0.0	1
+X cause Y	Y be from X	0.0	1
+X associate with Y	X come with Y	0.0	1
+X cause Y	X predispose to Y	0.0	1
+X cause by Y	X accompany Y	0.0	1
+X reduce Y	X administer for Y	0.0	1
+X use for Y	Y achieve with X	0.0	1
+X associate with Y	Y give to X	0.0	1
+X accompany by Y	X accompany with Y	0.11037268880786273	1
+X afford Y	Y obtain with X	0.0	1
+X suggest Y	Y associate with X	0.0	1
+X cause Y	X manifest as Y	0.0	1
+X associate with Y	Y result from X	0.0	1
+X relieve by Y	Y administer for X	0.0	1
+X achieve with Y	Y bring X	0.0	1
+X accompany Y	Y develop with X	0.0	1
+X appear as Y	X characterize by Y	0.0	1
+X occur in Y	X attack Y	0.0	1
+X occur with Y	Y accompany by X	0.0	1
+X afford by Y	Y provide X	0.0	1
+X cause Y	Y be in X	0.0	1
+X occur in Y	X affect Y	0.0	1
+X associate with Y	X occur during Y	0.0	1
+X treat with Y	Y alleviate X	0.0	1
+X associate with Y	X herald by Y	0.0	1
+X cause Y	Y induce by X	0.0	1
+X affect by Y	Y be against X	0.0	1
+X accompany by Y	Y cause by X	0.0	1
+X cause Y	X manifest by Y	0.0	1
+X achieve with Y	Y offer X	0.0	1
+X suggest Y	X accompany Y	0.0	1
+X cause Y	X affect Y	0.0	1
+X indicate for Y	X afford Y	0.0	1
+X cause Y	Y occur after X	0.0	1
+X be in Y	Y achieve with X	0.0	1
+X indicate Y	Y accompany by X	0.0	1
+X induce Y	X produce Y	0.0	1
+X affect by Y	Y affect X	0.104234513726265	1
+X contain Y	X base on Y	0.0	1
+X associate with Y	X develop from Y	0.0	1
+X recommend for Y	X afford Y	0.0	1
+X accompany by Y	Y accompany by X	0.0	1
+X give to Y	X associate with Y	0.0	1
+X develop in Y	X affect Y	0.0	1
+X involve Y	X attack Y	0.0	1
+X administer before Y	X give before Y	0.0	1
+X develop after Y	Y cause X	0.0	1
+X cause Y	X involve Y	0.0	1
+X alleviate Y	Y control by X	0.0	1
+X accompany by Y	Y follow X	0.0	1
+X cause Y	Y attribute to X	0.0	1
+X give to Y	Y associate with X	0.0	1
+X cause Y	X exacerbate Y	0.0	1
+X begin as Y	X cause Y	0.0	1
+X produce Y	X afford Y	0.0	1
+X produce Y	Y accompany by X	0.0	1
+X achieve with Y	Y recommend for X	0.0	1
+X suggest Y	X cause Y	0.0	1
+X afford Y	X bring Y	0.0	1
+X manifest by Y	X associate with Y	0.0	1
+X alleviate Y	Y relieve with X	0.0	1
+X use in Y	X administer to Y	0.0	1
+X affect by Y	Y be in X	0.0	1
+X be with Y	Y affect X	0.0	1
+X result in Y	Y associate with X	0.0	1
+X cause Y	X occur with Y	0.0	1
+X manifest as Y	Y associate with X	0.0	1
+X attribute to Y	X associate with Y	0.06139369103445823	1
+X involve Y	X affect Y	0.0	1
+X accompany Y	X complicate Y	0.0	1
+X follow Y	X accompany Y	0.0	1
+X affect by Y	X kill by Y	0.0	1
+X base on Y	X compose of Y	0.0	1
+X bring Y	Y achieve with X	0.0	1
+X occur from Y	Y associate with X	0.0	1
+X associate with Y	X follow by Y	0.0	1
+X cause by Y	Y accompany by X	0.0	1
+X affect Y	Y affect with X	0.06652577052599952	1
+X mean Y	X cause Y	0.0	1
+X increase Y	X cause Y	0.0	1
+X accompany by Y	Y complicate X	0.0	1
+X achieve with Y	Y indicate for X	0.0	1
+X treat by Y	Y alleviate X	0.0	1
+X help Y	X alleviate Y	0.0	1
+X accompany Y	Y follow X	0.0	1
+X attribute to Y	X cause by Y	0.0	1
+X exacerbate Y	X cause Y	0.0	1
+X involve Y	X cause Y	0.0	1
+X follow by Y	Y alternate with X	0.0	1
+X cause by Y	Y associate with X	0.0	1
+X distinguish from Y	Y associate with X	0.0	0
+X associate with Y	Y occur X	0.0	0
+X associate with Y	Y distinguish from X	0.0	0
+X avoid in Y	X use in Y	0.0	0
+X define as Y	Y associate with X	0.0	1
+X occur Y	Y associate with X	0.0	0
+X associate with Y	Y find in X	0.0	1
+X distinguish from Y	X associate with Y	0.0	0
+X associate with Y	X distinguish from Y	0.0	0
+X use in Y	X avoid in Y	0.0	0
+X progress to Y	X associate with Y	0.0	1
+X recommend for Y	X administer for Y	0.0	1
+X alleviate Y	Y respond to X	0.0	1
+X associate with Y	Y refer to X	0.0	1
+X alleviate Y	X decrease Y	0.0	1
+X affect by Y	Y eradicate X	0.0	1
+X characterize by Y	Y cause X	0.0	1
+X associate with Y	X produce by Y	0.0	1
+X administer to Y	X use in Y	0.0	1
+X relate to Y	Y cause X	0.0	1
+X associate with Y	Y manifest as X	0.0	1
+X precipitate by Y	Y cause X	0.0	1
+X associate with Y	Y result in X	0.0	1
+X accompany by Y	X attend with Y	0.12249091580436014	1
+X develop from Y	X associate with Y	0.0	1
+X be from Y	Y cause X	0.0	1
+X be in Y	X alleviate Y	0.0	1
+X occur with Y	Y associate with X	0.0	1
+X result from Y	Y cause X	0.0	1
+X affect in Y	Y involve X	0.0	1
+X attend with Y	X accompany by Y	0.12249091580436014	1
+X associate with Y	X occur in Y	0.0	1
+X prepare from Y	X base on Y	0.0	1
+X accompany Y	X follow Y	0.0	1
+X induce Y	X provide Y	0.0	1
+X afford Y	X offer Y	0.0	1
+X associate with Y	X result in Y	0.0	1
+X associate with Y	X see with Y	0.0	1
+X give Y	Y associate with X	0.0	1
+X alternate with Y	X give to Y	0.0	1
+X cause Y	X develop with Y	0.0	1
+X associate with Y	Y associate with X	0.0	1
+X affect Y	X develop in Y	0.0	1
+X occur with Y	Y cause X	0.0	1
+X indicate for Y	Y achieve with X	0.0	1
+X associate with Y	Y accompany with X	0.03060507407720047	1
+X use for Y	X administer for Y	0.0	1
+X develop with Y	Y accompany X	0.0	1
+X afford Y	X prescribe for Y	0.0	1
+X present with Y	Y associate with X	0.0	1
+X find in Y	X appear in Y	0.0	1
+X afford by Y	Y offer X	0.0	1
+X cause Y	X trigger Y	0.0	1
+X achieve with Y	Y prescribe for X	0.0	1
+X cause Y	Y mean X	0.0	1
+X achieve with Y	Y give X	0.0	1
+X destroy Y	X attack Y	0.0	1
+X alleviate Y	Y relieve by X	0.0	1
+X affect by Y	X treat with Y	0.0	1
+X come with Y	X associate with Y	0.0	1
+X accompany Y	Y accompany X	0.0	1
+X involve Y	X associate with Y	0.0	1
+X associate with Y	X develop Y	0.0	1
+X occur in Y	Y cause X	0.0	1
+X afford Y	X provide Y	0.0	1
+X follow Y	Y associate with X	0.0	1
+X kill Y	Y affect by X	0.0	1
+X produce Y	X induce Y	0.0	1
+X result from Y	Y associate with X	0.0	1
+X cause Y	Y characterize by X	0.0	1
+X administer for Y	X be for Y	0.0	1
+X associate with Y	X give to Y	0.0	1
+X be in Y	X administer to Y	0.0	1
+X produce by Y	Y cause X	0.0	1
+X cause by Y	X accompany by Y	0.0	1
+X associate with Y	Y attribute to X	0.06139369103445824	1
+X affect Y	X infect Y	0.0	1
+X cause Y	X start with Y	0.0	1
+X suggest Y	X associate with Y	0.0	1
+X obtain with Y	X achieve with Y	0.0	1
+X accompany Y	X cause by Y	0.0	1
+X base on Y	X make from Y	0.0	1
+X follow by Y	X associate with Y	0.0	1
+X involve Y	Y associate with X	0.0	1
+X use in Y	X administer for Y	0.0	1
+X occur with Y	X associate with Y	0.0	1
+X occur in Y	Y associate with X	0.0	1
+X recommend for Y	Y achieve with X	0.0	1
+X alleviate Y	X prescribe for Y	0.0	1
+X see in Y	Y associate with X	0.0	1
+X cause Y	Y occur in X	0.0	1
+X cause Y	X lead to Y	0.0	1
+X mean Y	Y associate with X	0.0	1
+X accompany by Y	X mean Y	0.0	1
+X suffer from Y	X attack with Y	0.0	1
+X destroy Y	Y affect by X	0.0	1
+X accompany by Y	Y follow by X	0.0	1
+X accompany Y	Y mean X	0.0	1
+X accompany by Y	X result in Y	0.0	1
+X follow by Y	X alternate with Y	0.0	1
+X present with Y	X cause Y	0.0	1
+X cause Y	X suggest Y	0.0	1
+X bring Y	X cause Y	0.0	1
+X affect Y	X be in Y	0.0	1
+X administer to Y	X give to Y	0.0	1
+X find in Y	Y associate with X	0.0	1
+X develop into Y	Y associate with X	0.0	1
+X control by Y	Y alleviate X	0.0	1
+X occur after Y	X associate with Y	0.0	1
+X associate with Y	Y come with X	0.0	1
+X achieve with Y	X obtain with Y	0.0	1
+X prescribe for Y	X administer for Y	0.0	1
+X occur from Y	X associate with Y	0.0	1
+X follow by Y	X cause Y	0.0	1
+X administer for Y	X use for Y	0.0	1
+X afford Y	X be for Y	0.0	1
+X use for Y	Y afford by X	0.0	1
+X alleviate Y	X give for Y	0.0	1
+X associate with Y	X accompany with Y	0.03060507407720047	1
+X cause Y	Y develop after X	0.0	1
+X infect Y	X affect Y	0.0	1
+X attack Y	Y affect by X	0.022154851247945036	1
+X accompany Y	X accompany by Y	0.10343033769171246	1
+X administer for Y	Y relieve by X	0.0	1
+X use for Y	X alleviate Y	0.0	1
+X give to Y	X alternate with Y	0.0	1
+X see with Y	X associate with Y	0.0	1
+X increase Y	X associate with Y	0.0	1
+X be for Y	X administer for Y	0.0	1
+X prescribe for Y	X alleviate Y	0.0	1
+X see in Y	X associate with Y	0.0	1
+X occur in Y	X associate with Y	0.0	1
+X accompany by Y	Y occur with X	0.0	1
+X appear in Y	X find in Y	0.0	1
+X cause Y	X precipitate Y	0.0	1
+X associate with Y	X involve Y	0.0	1
+X accompany Y	X cause Y	0.0	1
+X present as Y	X associate with Y	0.0	1
+X mean Y	Y cause X	0.0	1
+X associate with Y	Y give X	0.0	1
+X require for Y	X administer for Y	0.0	1
+X need for Y	X administer for Y	0.0	1
+X associate with Y	Y begin as X	0.0	1
+X induce Y	X cause Y	0.0	1
+X associate with Y	Y involve X	0.0	1
+X attribute to Y	X follow Y	0.0	1
+X administer for Y	X prescribe for Y	0.0	1
+X offer Y	Y afford by X	0.0	1
+X accompany by Y	X cause by Y	0.0	1
+X cause Y	X bring Y	0.0	1
+X be in Y	Y affect by X	0.0	1
+X precede by Y	X cause Y	0.0	1
+X involve Y	Y affect by X	0.0	1
+X associate with Y	X indicate Y	0.0	1
+X administer for Y	X help Y	0.0	1
+X afford Y	Y achieve with X	0.035237891309297775	1
+X manifest by Y	X cause Y	0.0	1
+X be for Y	X afford Y	0.0	1
+X affect by Y	X respond to Y	0.0	1
+X cause Y	X contribute to Y	0.0	1
+X reduce Y	X alleviate Y	0.0	1
+X associate with Y	X present with Y	0.0	1
+X cause Y	X result from Y	0.0	1
+X give Y	Y afford by X	0.0	1
+X give Y	X afford Y	0.0	1
+X come with Y	Y associate with X	0.0	1
+X associate with Y	X accompany Y	0.13083887665195928	1
+X accompany by Y	X follow by Y	0.0	1
+X follow Y	X accompany by Y	0.0	1
+X affect Y	X transmit to Y	0.0	1
+X associate with Y	Y occur after X	0.0	1
+X associate with Y	X contribute to Y	0.0	1
+X be in Y	X attribute to Y	0.0	1
+X prevent Y	Y affect by X	0.0	1
+X administer for Y	X use in Y	0.0	1
+X use for Y	X administer to Y	0.0	1
+X afford by Y	Y use for X	0.0	1
+X treat with Y	X affect by Y	0.0	1
+X occur in Y	Y affect with X	0.0	1
+X follow Y	Y accompany by X	0.0	1
+X order for Y	X administer for Y	0.0	1
+X occur in Y	Y show X	0.0	1
+X cause Y	X increase Y	0.0	1
+X affect by Y	Y eliminate X	0.0	1
+X associate with Y	Y develop with X	0.0	1
+X accompany Y	Y produce X	0.0	1
+X complicate Y	Y accompany by X	0.0	1
+X cause Y	Y precipitate by X	0.0	1
+X accompany by Y	X associate with Y	0.05549698115283835	1
+X associate with Y	Y complicate with X	0.0	1
+X see in Y	Y accompany by X	0.0	1
+X lead to Y	X cause Y	0.0	1
+X begin as Y	X associate with Y	0.0	1
+X accompany Y	Y associate with X	0.1308388766519592	1
+X afford Y	X give Y	0.0	1
+X be for Y	Y achieve with X	0.0	1

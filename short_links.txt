@@ -1,0 +1,10 @@
+s3://meni-biarcs/biarcs.00-of-99.gz
+s3://meni-biarcs/biarcs.01-of-99.gz
+s3://meni-biarcs/biarcs.02-of-99.gz
+s3://meni-biarcs/biarcs.03-of-99.gz
+s3://meni-biarcs/biarcs.04-of-99.gz
+s3://meni-biarcs/biarcs.05-of-99.gz
+s3://meni-biarcs/biarcs.06-of-99.gz
+s3://meni-biarcs/biarcs.07-of-99.gz
+s3://meni-biarcs/biarcs.08-of-99.gz
+s3://meni-biarcs/biarcs.09-of-99.gz

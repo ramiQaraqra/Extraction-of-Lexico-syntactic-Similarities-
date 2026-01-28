@@ -1,0 +1,2572 @@
+X confuse with Y	Y confound with X	0.07803034200309238	1
+X release into Y	X secrete into Y	0.31058263161987026	1
+X cause by Y	Y give X	0.040351468787583764	1
+X need for Y	Y treat with X	0.031742031570863624	1
+X give for Y	Y respond to X	0.05715597780009486	1
+X produce Y	Y induce by X	0.10975159233193744	1
+X alleviate Y	X help Y	0.06504778990228167	1
+X present with Y	X characterize by Y	0.09496761560447521	1
+X prescribe for Y	Y treat with X	0.02155269198453605	1
+X treat by Y	X prevent by Y	0.06930151690644508	1
+X develop Y	X contract Y	0.07378923709755542	1
+X result in Y	X manifest by Y	0.09249898621848592	1
+X inject into Y	X penetrate Y	0.09358810940506937	1
+X give Y	X lead to Y	0.0871836216731749	1
+X control by Y	X control with Y	0.08550568695843362	1
+X take Y	Y give to X	0.06980670611512504	1
+X respond to Y	Y kill X	0.0294138987996327	1
+X take for Y	X use for Y	0.10032734343009268	1
+X cause Y	Y follow X	0.10647701530342986	1
+X be against Y	Y treat with X	0.0	1
+X prescribe for Y	Y control with X	0.03356044955354845	1
+X occur after Y	Y cause X	0.12114425852041878	1
+X relieve by Y	X control by Y	0.05777434046164317	1
+X spread Y	X carry Y	0.11753287954742977	1
+X manage with Y	Y need for X	0.06261899090548856	1
+X order for Y	X be in Y	0.0	1
+X contribute to Y	X associate with Y	0.13182138128699722	1
+X associate with Y	Y present with X	0.15019602504887095	1
+X cause Y	Y produce by X	0.10316328804902322	1
+X meet Y	X combine with Y	0.046568914112585486	1
+X induce by Y	Y lead to X	0.13289688803782088	1
+X recommend for Y	X be in Y	0.0	1
+X be against Y	Y kill by X	0.0	1
+X require Y	Y use for X	0.10667128951944749	1
+X mean Y	X imply Y	0.2283026919961541	1
+X produce Y	Y derive from X	0.07550227318820296	1
+X occur in Y	Y have X	0.03920481734085129	1
+X correct by Y	Y relieve X	0.008779389648558655	1
+X accompany Y	Y cause X	0.14075358982106612	1
+X relieve with Y	Y alleviate X	0.03471331407585381	1
+X control Y	X relieve Y	0.08242500893170053	1
+X administer during Y	X use during Y	0.0747461637179313	1
+X treat by Y	X treat with Y	0.11238496927791979	1
+X develop from Y	Y cause X	0.05807292196353107	1
+X respond to Y	Y treat X	0.0588431014538998	1
+X confound with Y	Y confuse with X	0.07803034200309238	1
+X occur in Y	X be in Y	0.0	1
+X derive from Y	X synthesize from Y	0.02063822064475348	1
+X mask Y	Y respond to X	0.05322003129885614	1
+X be for Y	X take for Y	0.0	1
+X indicate Y	X occur in Y	0.12226993045053353	1
+X attribute to Y	Y produce X	0.0571250678567806	1
+X manage with Y	X relieve with Y	0.040032419214334876	1
+X develop in Y	Y affect with X	0.04014148018083786	1
+X be in Y	Y use X	0.0	1
+X cause Y	Y occur during X	0.13537725052495528	1
+X treat by Y	Y require for X	0.06853612186723289	1
+X treat with Y	Y relieve X	0.03819550945521529	1
+X carry by Y	X spread by Y	0.06080569276457316	1
+X provide from Y	X prescribe for Y	0.06871324453993345	1
+X result from Y	Y produce X	0.16401827862999852	1
+X use Y	Y be in X	0.0	1
+X require Y	Y require for X	0.20331005848189862	1
+X accompany with Y	Y accompany X	0.10195057549573386	1
+X follow by Y	Y complicate X	0.07890753176168375	1
+X cause Y	X imply Y	0.12447483163029156	1
+X produce Y	Y produce in X	0.1559221079945602	1
+X associate with Y	Y accompany X	0.12995807862723605	1
+X use in Y	X develop for Y	0.056897425608699315	1
+X develop Y	Y affect X	0.058138891997066344	1
+X isolate from Y	X find in Y	0.02890539625363529	1
+X recommend for Y	X require for Y	0.1006275814622529	1
+X cause Y	X aggravate Y	0.14064054773924933	1
+X complicate by Y	X lead to Y	0.06029760739459735	1
+X be with Y	Y characterize by X	0.0	1
+X prescribe for Y	X require for Y	0.0851611369551105	1
+X characterize by Y	X begin with Y	0.0944391357888861	1
+X associate with Y	X progress to Y	0.10769019019367139	1
+X characterize by Y	X give to Y	0.05808332917862611	1
+X require Y	Y treat X	0.044089949557742064	1
+X associate with Y	X attend with Y	0.03710116224944789	1
+X accompany by Y	Y accompany X	0.09839626322101604	1
+X indicate for Y	X develop for Y	0.09193381882464065	1
+X turn into Y	X lead to Y	0.10946176113088775	1
+X contain Y	X combine with Y	0.10251376653593601	1
+X follow Y	Y complicate by X	0.023979547536464557	1
+X involve Y	X characterize by Y	0.08469073828218866	1
+X correct by Y	Y use for X	0.023777279648327217	1
+X transmit through Y	X transmit by Y	0.16896535260868784	1
+X occur with Y	X occur in Y	0.1886305918602255	1
+X find in Y	Y carry X	0.06861990538167612	1
+X provide by Y	Y provide X	0.06270365411374383	1
+X present with Y	Y occur with X	0.1634409656479948	1
+X decrease Y	Y respond to X	0.07247970122861169	1
+X derive from Y	Y convert into X	0.08873998767256656	1
+X accompany by Y	X develop with Y	0.08172283774130391	1
+X be in Y	Y suggest X	0.0	1
+X convert Y	X digest Y	0.07850125907344907	1
+X produce Y	Y suggest X	0.10624032336285073	1
+X confuse with Y	X mistake for Y	0.07172391990318645	1
+X achieve with Y	Y be for X	0.0	1
+X require Y	X control with Y	0.020187028515476393	1
+X control with Y	Y eradicate X	0.026481797972500828	1
+X use as Y	X use for Y	0.16760552075471247	1
+X produce by Y	Y secrete X	0.06050859827970506	1
+X indicate for Y	X control Y	0.05000463506967564	1
+X offer Y	X use for Y	0.0981232853796317	1
+X contain Y	Y use as X	0.05758896030563317	1
+X affect by Y	Y kill X	0.014620273998789304	1
+X prevent by Y	X cure by Y	0.057098994641216705	1
+X control with Y	Y decrease X	0.02561659039083652	1
+X convert into Y	X convert to Y	0.18968549095495832	1
+X give Y	X prescribe for Y	0.019461204960523608	1
+X cause by Y	X involve Y	0.150677312219897	1
+X afford by Y	X provide by Y	0.10839802720249987	1
+X cause Y	X give to Y	0.1511463820061252	1
+X result from Y	X attribute to Y	0.08120653335400592	1
+X produce Y	X suggest Y	0.10624032336285073	1
+X attribute to Y	Y cause X	0.047876297683485156	1
+X develop after Y	X follow Y	0.06120372746893512	1
+X transmit by Y	X transmit through Y	0.16896535260868784	1
+X prescribe for Y	X help Y	0.053741395872352334	1
+X confound with Y	X differ from Y	0.04090158429672188	1
+X cure Y	Y control with X	0.014575019501507445	1
+X order for Y	X indicate for Y	0.0418033664086982	1
+X develop from Y	X result from Y	0.10945010958052268	1
+X eliminate Y	Y control with X	0.02717329671089903	1
+X cover Y	X be against Y	0.0	1
+X cause by Y	X relate to Y	0.10773002494221735	1
+X produce Y	X make Y	0.0991690235538686	1
+X reduce Y	X prevent Y	0.20401195379244105	1
+X suggest Y	Y begin with X	0.10697891875863355	1
+X associate with Y	X develop into Y	0.06616183092459837	1
+X mistake for Y	X confuse with Y	0.07172391990318645	1
+X accompany by Y	X present with Y	0.06880743593346854	1
+X result in Y	Y occur from X	0.2053332471073265	1
+X relieve by Y	X require Y	0.029527590946020442	1
+X control Y	Y treat with X	0.045008303362590686	1
+X manifest as Y	X associate with Y	0.06946954891330681	1
+X cause Y	X induce Y	0.29012697189120346	1
+X suggest Y	X cause by Y	0.10261269918154767	1
+X respond with Y	X treat with Y	0.08053014070669556	1
+X license for Y	X recommend for Y	0.026897774125445317	1
+X indicate Y	X cause by Y	0.130982889962369	1
+X reserve for Y	Y require X	0.04248300594631824	1
+X lead to Y	X precipitate Y	0.145249863665842	1
+X give to Y	Y give X	0.1592749588717544	1
+X convert to Y	X reduce to Y	0.0749569020927231	1
+X eliminate Y	X eradicate Y	0.1126066332257894	1
+X present as Y	Y indicate X	0.07379009625048905	1
+X suggest Y	Y occur with X	0.15355409641972545	1
+X isolate from Y	X obtain from Y	0.08779417108590372	1
+X result in Y	Y cause X	0.36122577476846174	1
+X complicate with Y	X associate with Y	0.01915474575572075	1
+X contain Y	X prepare from Y	0.029399250233076647	1
+X produce Y	X aggravate Y	0.09059961207700754	1
+X require for Y	Y manage with X	0.03411456129986187	1
+X alleviate Y	Y manage with X	0.022286754841147616	1
+X use for Y	X require for Y	0.15109431380035834	1
+X complicate Y	X accompany Y	0.08924327081561466	1
+X die of Y	X expose to Y	0.08585364512064081	1
+X treat with Y	Y decrease X	0.053580551424730914	1
+X relieve by Y	Y control X	0.03671999181257852	1
+X cure by Y	X treat with Y	0.024211838259854096	1
+X suggest Y	X lead to Y	0.18812000596961193	1
+X eradicate Y	Y control with X	0.026481797972500828	1
+X confuse with Y	X differ from Y	0.04088043115775729	1
+X combine with Y	X unite with Y	0.2177023496070183	1
+X contribute to Y	X result in Y	0.26114200610769234	1
+X destroy Y	X be against Y	0.0	1
+X indicate Y	Y manifest by X	0.05286481352566406	1
+X be in Y	Y cure by X	0.0	1
+X control Y	X order for Y	0.038657433321630415	1
+X involve Y	X confine to Y	0.09544477728932457	1
+X kill Y	X eliminate Y	0.03258040421996112	1
+X cause Y	X accompany by Y	0.057649415948058204	1
+X meet Y	Y encounter X	0.10617898685854181	1
+X meet Y	X encounter Y	0.10617898685854181	1
+X occur with Y	X complicate Y	0.19815891463930535	1
+X result from Y	X occur after Y	0.25702686731748564	1
+X cause Y	X mean Y	0.1389610360542651	1
+X follow by Y	Y succeed to X	0.05115714314957779	1
+X accompany Y	Y follow by X	0.10877387632089935	1
+X make Y	X release Y	0.05298030890269717	1
+X complicate Y	Y lead to X	0.15034343803638853	1
+X result in Y	Y accompany X	0.14092029950934806	1
+X take for Y	Y relieve by X	0.040773681012245516	1
+X reserve for Y	Y treat with X	0.03448913076152547	1
+X follow Y	X complicate by Y	0.023979547536464557	1
+X transmit to Y	X affect Y	0.04295139917770026	1
+X result in Y	X give to Y	0.13737414134273543	1
+X unite with Y	Y meet X	0.05353039014385412	1
+X present as Y	Y associate with X	0.11003672213348094	1
+X relate to Y	Y lead to X	0.1490105755578034	1
+X affect with Y	Y occur in X	0.02551255952565687	1
+X associate with Y	X accompany by Y	0.055413373523429496	1
+X administer to Y	X be in Y	0.0	1
+X use for Y	X use during Y	0.07524502671242066	1
+X include Y	X contain Y	0.17021512988790036	1
+X be for Y	X use in Y	0.0	1
+X see in Y	Y cause X	0.02122815187216439	1
+X treat with Y	X give Y	0.04895769950436704	1
+X affect by Y	Y involve X	0.0851551758571921	1
+X associate with Y	X occur with Y	0.2487944659900959	1
+X compose of Y	X base on Y	0.04758842268448063	1
+X eliminate Y	Y prevent by X	0.07329694893800277	1
+X prescribe for Y	X be for Y	0.0	1
+X license for Y	X indicate for Y	0.03801657813909823	1
+X use in Y	X use as Y	0.12514832096858472	1
+X cause by Y	Y characterize by X	0.1088731167242814	1
+X cause by Y	X indicate Y	0.130982889962369	1
+X lead to Y	X follow by Y	0.12877841889281014	1
+X be in Y	Y consist of X	0.0	1
+X base on Y	X prepare from Y	0.042184978149287414	1
+X indicate Y	X associate with Y	0.14788598884525203	1
+X achieve with Y	Y require for X	0.04870459407476477	1
+X infect with Y	X carry Y	0.02783396992752653	1
+X invent Y	X find Y	0.0822846368789902	1
+X correct with Y	X treat with Y	0.018347865968185523	1
+X associate with Y	Y cause by X	0.18444266722856242	1
+X control Y	X treat Y	0.07719595123136087	1
+X require for Y	Y achieve with X	0.04870459407476477	1
+X imply Y	X cause Y	0.12447483163029158	1
+X alternate with Y	Y follow by X	0.07903123028184354	1
+X give Y	X indicate for Y	0.026342136104358285	1
+X respond to Y	Y alleviate X	0.04017644762588956	1
+X see in Y	Y present with X	0.05832942319941044	1
+X accompany with Y	X associate with Y	0.027824850826132407	1
+X produce Y	Y see in X	0.03631903266243092	1
+X be in Y	Y transmit X	0.0	1
+X manifest by Y	X present with Y	0.06881515804603139	1
+X alleviate Y	X use for Y	0.02942442535986198	1
+X control by Y	Y provide from X	0.05999930657836649	1
+X correct Y	Y treat with X	0.04318741790699791	1
+X give to Y	Y follow X	0.10474656731138404	1
+X associate with Y	Y occur with X	0.2487944659900959	1
+X give Y	X cause Y	0.08472656983063225	1
+X mean Y	X refer to Y	0.17549616510346983	1
+X develop from Y	Y lead to X	0.06908136191222654	1
+X include Y	X characterize by Y	0.043532746682488015	1
+X precipitate Y	X cause Y	0.14291590318605285	1
+X characterize by Y	X involve Y	0.08469073828218868	1
+X relieve with Y	Y prescribe for X	0.010163806376212255	1
+X suffer from Y	X have Y	0.0986007784059441	1
+X derive from Y	X form from Y	0.08136213448983692	1
+X confine to Y	X involve Y	0.09544477728932459	1
+X administer during Y	X use in Y	0.01709978167374128	1
+X transmit Y	Y spread by X	0.04986307025403486	1
+X prescribe for Y	X afford Y	0.033764475160348376	1
+X relieve with Y	X control with Y	0.039616224259990944	1
+X control Y	X provide from Y	0.05066417842577558	1
+X indicate for Y	X reduce Y	0.03843826257204291	1
+X relieve with Y	X respond to Y	0.016900249533847573	1
+X give Y	Y provide by X	0.021269428237985562	1
+X join with Y	X meet Y	0.06544885641471741	1
+X provide Y	X indicate for Y	0.04767690024969875	1
+X cause by Y	Y contribute to X	0.12133138059892891	1
+X associate with Y	X present as Y	0.1100367221334809	1
+X convert Y	X break Y	0.11167613159644829	1
+X discharge Y	X produce Y	0.056611932426711	1
+X be for Y	X help Y	0.0	1
+X respond to Y	Y be for X	0.0	1
+X use Y	Y recommend for X	0.027451572496043457	1
+X die of Y	X get Y	0.058389533703077576	1
+X contain Y	X carry Y	0.09713070873050542	1
+X affect Y	X occur in Y	0.15867211003256734	1
+X lead to Y	Y complicate X	0.1503434380363885	1
+X lead to Y	Y occur from X	0.15705672622503558	1
+X unite with Y	X meet Y	0.05353039014385412	1
+X control by Y	X relieve by Y	0.05777434046164317	1
+X control with Y	Y be in X	0.0	1
+X result from Y	Y present as X	0.12755879305822315	1
+X be against Y	X destroy Y	0.0	1
+X characterize by Y	X appear as Y	0.056904850807614336	1
+X achieve with Y	Y be in X	0.0	1
+X provide from Y	X reduce Y	0.039374313496934654	1
+X transmit by Y	X be in Y	0.0	1
+X compose of Y	X consist of Y	0.11592589091287706	1
+X present as Y	X characterize by Y	0.10686878738384191	1
+X manage with Y	X respond to Y	0.046752753823695425	1
+X develop into Y	X progress to Y	0.08920924135850399	1
+X give to Y	X cause Y	0.1511463820061252	1
+X cause Y	X accompany with Y	0.025789223890411547	1
+X employ as Y	X use as Y	0.13226129325742175	1
+X correct by Y	X require Y	0.020940073370711958	1
+X follow Y	X be in Y	0.0	1
+X prescribe for Y	X use for Y	0.06324018645784911	1
+X involve Y	Y suggest X	0.14310671440651054	1
+X occur from Y	X follow Y	0.07117848263063786	1
+X give to Y	Y result from X	0.13184765369105808	1
+X prevent Y	X protect from Y	0.16973931919486274	1
+X protect from Y	X prevent Y	0.16973931919486268	1
+X use as Y	Y compose of X	0.046324033810945554	1
+X give for Y	X order for Y	0.06125085869273995	1
+X relieve Y	X order for Y	0.035505273342584895	1
+X affect Y	Y have X	0.06970066514003237	1
+X occur with Y	X present with Y	0.1634409656479948	1
+X alleviate Y	X control Y	0.05798010441460942	1
+X treat Y	X prevent Y	0.07779345522935388	1
+X eradicate Y	Y affect by X	0.081536820097163	1
+X give for Y	Y manage with X	0.058540592469785574	1
+X obtain from Y	X derive from Y	0.10062155126794617	1
+X cause by Y	X occur from Y	0.2136508908574654	1
+X be for Y	Y obtain with X	0.0	1
+X result in Y	Y occur after X	0.2064693043753341	1
+X convert Y	Y convert by X	0.04701720415642303	1
+X indicate Y	Y begin with X	0.0991468841069949	1
+X result in Y	Y relate to X	0.1474243042179685	1
+X enter Y	X penetrate Y	0.11893155650200135	1
+X suggest Y	X relate to Y	0.1279318575623864	1
+X relieve Y	X prevent Y	0.14916765731665552	1
+X help Y	Y control with X	0.018128916014047165	1
+X prescribe for Y	X provide from Y	0.06871324453993345	1
+X use for Y	Y be with X	0.0	1
+X isolate from Y	Y produce X	0.060695389618451695	1
+X cure Y	X prescribe for Y	0.08849023387572934	1
+X prescribe for Y	X relieve Y	0.051564544371638994	1
+X cause Y	X precede by Y	0.02823537377007336	1
+X treat by Y	X control with Y	0.032657281249349565	1
+X mean Y	X accompany by Y	0.04981418527703228	1
+X relieve by Y	Y correct X	0.033472829887729566	1
+X occur with Y	Y suggest X	0.1535540964197254	1
+X be in Y	X observe in Y	0.0	1
+X accompany Y	X associate with Y	0.12995807862723607	1
+X give for Y	X use for Y	0.11276500325040112	1
+X prescribe for Y	Y treat by X	0.04113738558376531	1
+X be against Y	Y control with X	0.0	1
+X take Y	X treat with Y	0.07333227337317101	1
+X cause by Y	Y suggest X	0.10261269918154765	1
+X associate with Y	X manifest as Y	0.06946954891330681	1
+X induce by Y	Y cause X	0.10928514241291117	1
+X mean Y	X cause by Y	0.08136023932517505	1
+X release Y	X manufacture Y	0.0820210276865501	1
+X produce Y	Y develop from X	0.07670569183669192	1
+X involve Y	X define as Y	0.05441831565580332	1
+X precede Y	Y characterize by X	0.09986898720038435	1
+X respond to Y	Y prevent X	0.06319140963822877	1
+X order for Y	X control Y	0.03865743332163041	1
+X contribute to Y	X characterize by Y	0.0913525356020388	1
+X enter Y	Y fertilize by X	0.0012243468502678328	1
+X unite with Y	Y unite with X	0.0	1
+X complicate by Y	X follow Y	0.023979547536464557	1
+X encounter Y	Y unite with X	0.06813723530579449	1
+X prepare from Y	Y use as X	0.039121003755370476	1
+X relate to Y	Y contribute to X	0.14376479653663848	1
+X secrete into Y	X release into Y	0.3105826316198703	1
+X attribute to Y	Y associate with X	0.05938828488036176	1
+X produce Y	Y attribute to X	0.05712506785678062	1
+X find in Y	X transmit by Y	0.019519713155606095	1
+X digest Y	X hydrolyze Y	0.18646159618648758	1
+X mean Y	X define as Y	0.06269153873406787	1
+X transmit by Y	X carry by Y	0.04930517976966809	1
+X prescribe for Y	X use in Y	0.043105116817154	1
+X result from Y	Y manifest as X	0.11130947440249297	1
+X control Y	X need for Y	0.09613179418317076	1
+X cover Y	X kill Y	0.03670268293340806	1
+X relieve by Y	Y help X	0.02698746035418772	1
+X be in Y	Y cause X	0.0	1
+X develop into Y	Y cause by X	0.07448758406373802	1
+X attack with Y	X suffer from Y	0.06629005534258879	1
+X characterize by Y	X consist of Y	0.03373633393846843	1
+X cause Y	X begin as Y	0.07330520169336775	1
+X relieve by Y	Y give for X	0.04052982985426894	1
+X affect by Y	Y prevent X	0.06976929456335741	1
+X affect Y	Y affect by X	0.1019940580084657	1
+X provide from Y	X use for Y	0.043242549025775213	1
+X be in Y	X enter Y	0.0	1
+X use with Y	X combine with Y	0.06824319899471394	1
+X cause by Y	Y aggravate X	0.13280069359863897	1
+X complicate with Y	Y associate with X	0.01915474575572075	1
+X relieve with Y	Y be for X	0.0	1
+X mean Y	Y accompany X	0.09786049432432989	1
+X treat Y	Y require X	0.04408994955774206	1
+X relieve by Y	Y improve X	0.020456687091223183	1
+X manufacture Y	X produce Y	0.06238535637395674	1
+X produce in Y	Y make X	0.04287668310534232	1
+X eliminate Y	Y respond to X	0.07848140565944225	1
+X metabolize by Y	X convert by Y	0.0	1
+X attack Y	X affect Y	0.05558611355976493	1
+X mask Y	Y control with X	0.0335237754541854	1
+X suggest Y	Y cause X	0.14093791882248113	1
+X develop with Y	X associate with Y	0.1135197474952039	1
+X be in Y	X follow Y	0.0	1
+X affect in Y	Y affect X	0.12997985772986603	1
+X join with Y	X combine with Y	0.08248611748230224	1
+X define as Y	X involve Y	0.05441831565580331	1
+X involve Y	Y affect in X	0.07393270445579424	1
+X follow by Y	Y give to X	0.0856609272093596	1
+X use in Y	X be against Y	0.0	1
+X develop with Y	Y associate with X	0.1135197474952039	1
+X attribute to Y	X be in Y	0.0	1
+X provide Y	X afford Y	0.16108213931920798	1
+X have Y	X characterize by Y	0.04325676725147506	1
+X recommend for Y	X license for Y	0.026897774125445317	1
+X need for Y	X reduce Y	0.05203528904113683	1
+X achieve with Y	Y afford X	0.033042470819176155	1
+X digest Y	X convert Y	0.0785012590734491	1
+X occur in Y	X occur during Y	0.14116398154186036	1
+X cause Y	Y result in X	0.3612257747684616	1
+X relieve Y	X alleviate Y	0.1686676650481298	1
+X treat with Y	Y help X	0.04164264846296186	1
+X convert into Y	X reduce to Y	0.11970272575123837	1
+X produce by Y	X derive from Y	0.08855804454991373	1
+X characterize by Y	Y see in X	0.030392217234955443	1
+X follow Y	Y follow by X	0.10286269031738733	1
+X produce Y	Y achieve with X	0.01654499903996551	1
+X infect Y	Y infect with X	0.1002270171934417	1
+X manifest as Y	Y cause by X	0.09888985076052138	1
+X result from Y	X cause Y	0.27369569638312713	1
+X follow Y	Y result in X	0.10255493808593032	1
+X respond to Y	X affect by Y	0.08665658932753953	1
+X administer for Y	X be in Y	0.0	1
+X affect Y	Y be with X	0.0	1
+X afford Y	X indicate for Y	0.04736217577555157	1
+X help Y	X give for Y	0.06876163149321908	1
+X include Y	Y combine with X	0.06580422870578864	1
+X indicate for Y	X order for Y	0.0418033664086982	1
+X correct Y	Y correct with X	0.055815754682179954	1
+X transmit through Y	X spread by Y	0.06701482261702738	1
+X confound with Y	Y mistake for X	0.062142346338089446	1
+X use against Y	X kill Y	0.03488080404249339	1
+X cause by Y	X suggest Y	0.10261269918154765	1
+X occur with Y	X produce Y	0.1560859522016776	1
+X use in Y	X need for Y	0.07875004814230778	1
+X control with Y	Y relieve X	0.014532682254204949	1
+X relate to Y	Y associate with X	0.11846743022926359	1
+X respond to Y	X cure by Y	0.04304488593576509	1
+X aggravate Y	Y cause by X	0.13280069359863894	1
+X use for Y	X have Y	0.08979634427362024	1
+X be against Y	X use against Y	0.0	1
+X produce by Y	X result from Y	0.18590773051831264	1
+X characterize by Y	Y precede X	0.09986898720038435	1
+X occur in Y	Y give X	0.05886336191441493	1
+X ejaculate Y	X produce Y	0.0074976308109170895	1
+X occur from Y	Y produce X	0.08798136637339289	1
+X confound with Y	Y confound with X	0.0	1
+X give for Y	X alleviate Y	0.05477406733469716	1
+X lead to Y	Y occur after X	0.1492619782960691	1
+X bring Y	X provide Y	0.0759474766348194	1
+X cause by Y	Y produce X	0.1117465950937329	1
+X produce Y	X offer Y	0.06701173791916147	1
+X use for Y	Y require X	0.10667128951944743	1
+X follow by Y	Y follow by X	0.0	1
+X occur from Y	X result from Y	0.28766509331416973	1
+X find in Y	X enter Y	0.08382551989416295	1
+X precede by Y	X complicate Y	0.043968324628911905	1
+X compose of Y	X prepare from Y	0.059555582769956907	1
+X prevent by Y	Y lead to X	0.05579906552739443	1
+X be in Y	Y develop X	0.0	1
+X obtain from Y	Y produce X	0.0486171775845086	1
+X accompany by Y	X accompany Y	0.09839626322101604	1
+X infect with Y	Y carry by X	0.03873637376949169	1
+X relieve with Y	Y use for X	0.010724925811913342	1
+X induce Y	Y cause by X	0.12453328397647838	1
+X synthesize from Y	X derive from Y	0.02063822064475348	1
+X follow Y	X be after Y	0.0	1
+X control with Y	Y alleviate X	0.025053116433251553	1
+X reduce Y	Y relieve by X	0.02240061994972731	1
+X reduce Y	X be for Y	0.0	1
+X relieve Y	Y cure by X	0.007653494337868659	1
+X give before Y	X administer before Y	0.0	1
+X prescribe for Y	Y manage with X	0.027557299920191642	1
+X manifest as Y	X produce Y	0.04709583580396361	1
+X carry Y	X have Y	0.08260009128492585	1
+X correct by Y	X relieve by Y	0.061206363339459974	1
+X produce Y	Y be in X	0.0	1
+X infect with Y	Y be in X	0.0	1
+X hydrolyze Y	Y hydrolyze by X	0.016368987284344216	1
+X make from Y	X base on Y	0.06874596419758035	1
+X die from Y	X get Y	0.03686141642728666	1
+X require Y	Y reserve for X	0.04248300594631824	1
+X produce Y	X promote Y	0.11147959879962818	1
+X use during Y	X administer during Y	0.07474616371793129	1
+X associate with Y	Y present as X	0.1100367221334809	1
+X associate with Y	X increase Y	0.12264520145504709	1
+X produce Y	X present with Y	0.11619206238784399	1
+X alleviate Y	X be in Y	0.0	1
+X require Y	Y correct X	0.056149688804001605	1
+X occur from Y	Y cause X	0.13363390931181146	1
+X prevent by Y	Y protect against X	0.08041476974148082	1
+X complicate Y	Y follow X	0.07250144925145993	1
+X bring Y	X use for Y	0.07163714633222192	1
+X manage with Y	Y help X	0.039911242161698834	1
+X cause by Y	X be in Y	0.0	1
+X transmit Y	X develop Y	0.06322277983220026	1
+X be against Y	X cover Y	0.0	1
+X transmit through Y	X transmit via Y	0.04544185859196644	1
+X produce Y	Y follow X	0.10009578532704498	1
+X control with Y	Y use against X	0.036156753052047824	1
+X occur with Y	X cause by Y	0.22257272989260563	1
+X isolate from Y	X produce by Y	0.08887973420490713	1
+X kill by Y	X affect by Y	0.04351288736456768	1
+X use during Y	X use for Y	0.07524502671242063	1
+X enter Y	X get into Y	0.08655817180794827	1
+X associate with Y	Y follow X	0.10083202081886125	1
+X prescribe for Y	Y control by X	0.05289972876209585	1
+X cause Y	Y cause by X	0.16630183706746152	1
+X follow Y	Y cause X	0.1064770153034299	1
+X treat with Y	X prevent by Y	0.054229816527063344	1
+X prevent Y	X eliminate Y	0.12804782857217747	1
+X produce Y	Y relate to X	0.06402192715629755	1
+X control Y	Y control with X	0.057585873685416025	1
+X accompany with Y	X accompany by Y	0.10679695769691523	1
+X associate Y	X cause Y	0.08212485842346302	1
+X develop Y	X associate with Y	0.11804032752518133	1
+X combine with Y	Y encounter X	0.050083763441673555	1
+X carry by Y	X transmit by Y	0.049305179769668084	1
+X secrete by Y	Y produce X	0.009847718057281364	1
+X attribute to Y	X result from Y	0.08120653335400592	1
+X affect by Y	Y attack X	0.021147219438763094	1
+X inject into Y	Y penetrate by X	0.04723949049992209	1
+X need for Y	X relieve Y	0.039731500827312465	1
+X present as Y	X result in Y	0.10212129923377562	1
+X accompany by Y	Y produce X	0.04529930424401434	1
+X present with Y	X associate with Y	0.1501960250488709	1
+X be against Y	Y affect by X	0.0	1
+X associate with Y	Y imply X	0.09730751717915608	1
+X relieve with Y	Y reduce X	0.0046656059803077445	1
+X mask Y	Y treat with X	0.0251788744099062	1
+X produce Y	Y obtain from X	0.04861717758450863	1
+X alternate with Y	Y alternate with X	0.0	1
+X imply Y	X define as Y	0.07811083490552702	1
+X prevent Y	X wipe Y	0.03933988914077709	1
+X need for Y	X require for Y	0.20477059602215275	1
+X secrete Y	Y secrete by X	0.048785811888141774	1
+X make Y	X produce Y	0.09916902355386854	1
+X use in Y	X be for Y	0.0	1
+X penetrate Y	Y penetrate by X	0.058807673608348245	1
+X receive Y	X have Y	0.06659958872813446	1
+X accompany Y	Y accompany with X	0.1019505754957338	1
+X order for Y	X give for Y	0.06125085869273993	1
+X mistake for Y	X confound with Y	0.06214234633808944	1
+X mask Y	X alleviate Y	0.116556109109426	1
+X take for Y	X give for Y	0.12394074343608562	1
+X consist of Y	X have Y	0.05654284980095767	1
+X kill Y	X cover Y	0.03670268293340806	1
+X treat with Y	Y correct X	0.04318741790699791	1
+X manufacture Y	X make Y	0.05016949079232092	1
+X prevent Y	Y prevent by X	0.10743850869247117	1
+X develop with Y	X accompany by Y	0.08172283774130391	1
+X treat with Y	X relieve by Y	0.03434121496751676	1
+X relieve with Y	Y relieve X	0.021359905469438535	1
+X relieve Y	X improve Y	0.09038464882518663	1
+X see in Y	X indicate Y	0.033363980450122725	1
+X cure Y	Y cure by X	0.029871839491940028	1
+X have Y	X consist of Y	0.056542849800957674	1
+X carry Y	Y carry by X	0.08154669922369648	1
+X correct with Y	Y use for X	0.01459793853285896	1
+X relate to Y	X result from Y	0.15303071738535107	1
+X see in Y	X occur in Y	0.03000161863020032	1
+X administer to Y	X use for Y	0.03829636495187801	1
+X take for Y	Y relieve with X	0.02122525682731344	1
+X follow Y	Y follow X	0.0	1
+X predispose to Y	X cause Y	0.12192372363735776	1
+X follow by Y	Y accompany by X	0.10047518332126171	1
+X suggest Y	Y accompany by X	0.06013741502194298	1
+X require Y	Y prescribe for X	0.03271306050732484	1
+X carry Y	Y transmit by X	0.01985357009539404	1
+X contribute to Y	X cause Y	0.17072410377170608	1
+X accompany Y	Y result in X	0.14092029950934806	1
+X produce Y	Y make by X	0.03406803205518692	1
+X progress to Y	Y cause by X	0.11009199667665323	1
+X develop from Y	X cause by Y	0.09015451469776509	1
+X be in Y	Y have X	0.0	1
+X complicate by Y	Y cause by X	0.08156048095236149	1
+X use in Y	X reduce Y	0.05115693725261764	1
+X occur in Y	X obtain from Y	0.04297452508347059	1
+X use for Y	X take for Y	0.10032734343009268	1
+X accompany Y	X occur in Y	0.10773620806502222	1
+X associate with Y	X begin as Y	0.06676258950758232	1
+X require for Y	Y require X	0.20331005848189848	1
+X afford Y	X recommend for Y	0.04575884585853187	1
+X recommend for Y	X be for Y	0.0	1
+X lead to Y	Y indicate X	0.19706080093221498	1
+X complicate by Y	Y result from X	0.09156957275948117	1
+X occur in Y	X cause by Y	0.09339405182189935	1
+X cause Y	Y accompany X	0.14075358982106617	1
+X treat by Y	Y mask X	0.028938349063135606	1
+X relieve with Y	Y take for X	0.021225256827313445	1
+X use Y	Y use in X	0.1542373961484445	1
+X complicate by Y	Y follow X	0.023979547536464557	1
+X provide from Y	X relieve Y	0.05628443693894901	1
+X help Y	X be for Y	0.0	1
+X be in Y	X occur during Y	0.0	1
+X suggest Y	Y result from X	0.19243395611594316	1
+X kill Y	X destroy Y	0.13676525050385713	1
+X characterize by Y	Y occur during X	0.09861704406800877	1
+X reduce Y	X mask Y	0.07167555823588977	1
+X relieve Y	Y respond to X	0.03703220379497134	1
+X occur with Y	Y lead to X	0.23284576227264284	1
+X manifest by Y	Y result from X	0.09621014348165116	1
+X recommend for Y	X develop for Y	0.09546185686994077	1
+X make from Y	X make of Y	0.11366558471440498	1
+X suggest Y	X be in Y	0.0	1
+X develop Y	X cause Y	0.11551794667999986	1
+X attend with Y	X associate with Y	0.037101162249447886	1
+X require Y	Y administer for X	0.01271274231648749	1
+X develop for Y	X be for Y	0.0	1
+X lead to Y	X give Y	0.08718362167317494	1
+X manage with Y	Y give for X	0.058540592469785574	1
+X need for Y	X prescribe for Y	0.0785197070830691	1
+X accompany Y	Y occur with X	0.1565974111952305	1
+X present with Y	X result in Y	0.14445727766029193	1
+X confine to Y	X affect Y	0.08188327299650444	1
+X use as Y	X use in Y	0.1251483209685847	1
+X follow Y	Y occur with X	0.11048298814447657	1
+X occur with Y	Y accompany X	0.1565974111952305	1
+X cure with Y	X treat by Y	0.012290562305829061	1
+X trigger Y	X cause Y	0.12945896417028246	1
+X have Y	X transmit Y	0.07365797842750335	1
+X accompany by Y	Y see in X	0.04279640479343384	1
+X take for Y	X help Y	0.08813276005829616	1
+X afford Y	X use for Y	0.09111513777264217	1
+X indicate for Y	Y control with X	0.03127474009687111	1
+X associate with Y	X develop with Y	0.1135197474952039	1
+X be in Y	Y carry X	0.0	1
+X precede Y	X follow by Y	0.18631499738174753	1
+X indicate for Y	X give Y	0.02634213610435828	1
+X produce Y	Y result from X	0.16401827862999854	1
+X be for Y	X kill Y	0.0	1
+X obtain from Y	X find in Y	0.07336430500577173	1
+X contain Y	X include Y	0.17021512988790022	1
+X produce Y	Y occur with X	0.15608595220167762	1
+X present as Y	X produce Y	0.07792979587437115	1
+X prescribe for Y	X need for Y	0.07851970708306912	1
+X produce Y	X accompany Y	0.11011931894322771	1
+X treat with Y	Y reserve for X	0.03448913076152546	1
+X relieve by Y	X respond to Y	0.05314097350241101	1
+X give Y	X offer Y	0.13296143484243939	1
+X confound with Y	Y distinguish from X	0.07397810491149763	1
+X cause Y	X result in Y	0.3612257747684616	1
+X treat with Y	Y cure X	0.03308279286453129	1
+X cause Y	Y result from X	0.2736956963831271	1
+X destroy Y	X kill Y	0.13676525050385713	1
+X complicate Y	Y precede X	0.12266667436380298	1
+X mean Y	X associate with Y	0.09439390450050777	1
+X manage with Y	Y require for X	0.03411456129986188	1
+X be after Y	Y follow by X	0.0	1
+X be for Y	X bring Y	0.0	1
+X occur during Y	Y cause X	0.13537725052495522	1
+X associate with Y	Y relate to X	0.11846743022926359	1
+X need for Y	X help Y	0.06870069558914627	1
+X treat by Y	Y treat X	0.05366379957573637	1
+X be in Y	X transmit by Y	0.0	1
+X control with Y	Y be against X	0.0	1
+X correct Y	Y treat by X	0.030467285789727957	1
+X result from Y	Y result in X	0.3741060005113911	1
+X occur in Y	X indicate Y	0.12226993045053337	1
+X treat by Y	X manage with Y	0.056808205322745366	1
+X use for Y	X afford Y	0.09111513777264219	1
+X convert to Y	X convert into Y	0.1896854909549583	1
+X join with Y	Y meet X	0.06544885641471741	1
+X use against Y	X prevent Y	0.02905077606570595	1
+X hydrolyze Y	X break Y	0.07619616772324281	1
+X control Y	X mask Y	0.05759939612397918	1
+X lead to Y	X contribute to Y	0.24972365814480213	1
+X reduce Y	X protect from Y	0.10890499498197358	1
+X alleviate Y	X reduce Y	0.1021982022254905	1
+X help Y	Y control by X	0.032548865148642185	1
+X relieve by Y	Y decrease X	0.03291630679808525	1
+X relate to Y	X attribute to Y	0.07995489278506604	1
+X produce by Y	X cause by Y	0.19761370678648338	1
+X relieve by Y	Y be for X	0.0	1
+X result in Y	Y suggest X	0.1667154225411462	1
+X combine with Y	X use as Y	0.07281724559178637	1
+X use for Y	Y relieve with X	0.010724925811913342	1
+X be in Y	Y control with X	0.0	1
+X occur in Y	Y contain X	0.1131103268432396	1
+X find in Y	Y present X	0.07540503046285242	1
+X lead to Y	Y follow X	0.10232408554585563	1
+X provide Y	Y achieve with X	0.026058069324861412	1
+X attack Y	X occur in Y	0.06574534338792376	1
+X derive from Y	X make from Y	0.0718638665741018	1
+X find in Y	Y transmit X	0.03857850284875834	1
+X mask Y	X use for Y	0.030180672528855382	1
+X treat by Y	Y be against X	0.0	1
+X respond to Y	Y use in X	0.0670487403754112	1
+X inhibit by Y	Y inhibit X	0.12395006050586221	1
+X require for Y	X be in Y	0.0	1
+X be in Y	X control Y	0.0	1
+X treat with Y	X overcome by Y	0.0255961394635075	1
+X give for Y	X recommend for Y	0.08642393626698358	1
+X occur during Y	X associate with Y	0.15031278937846362	1
+X indicate Y	Y characterize by X	0.08869522366020831	1
+X act as Y	Y include X	0.0682316041404251	1
+X derive from Y	Y produce X	0.07550227318820298	1
+X bring Y	X afford Y	0.12312911970922624	1
+X alternate with Y	X follow by Y	0.07903123028184354	1
+X follow by Y	Y occur with X	0.15139867851536873	1
+X follow by Y	Y be after X	0.0	1
+X treat with Y	Y cover X	0.027505633072242623	1
+X cause Y	X follow by Y	0.10757386565937528	1
+X refer to Y	X imply Y	0.17714042897533058	1
+X find in Y	X associate with Y	0.04304708944932541	1
+X pass through Y	X enter Y	0.17549650165921069	1
+X use as Y	X combine with Y	0.0728172455917864	1
+X be for Y	Y relieve by X	0.0	1
+X control Y	X alleviate Y	0.057980104414609414	1
+X resemble Y	X simulate Y	0.10603392476982049	1
+X indicate Y	X be in Y	0.0	1
+X cure by Y	X require Y	0.022386735680276427	1
+X get into Y	X inject into Y	0.08005840600131497	1
+X accompany Y	Y accompany by X	0.09839626322101608	1
+X prescribe for Y	X take for Y	0.06824559141562796	1
+X be in Y	X result from Y	0.0	1
+X result from Y	Y manifest by X	0.09621014348165115	1
+X accompany Y	X suggest Y	0.12323546403122798	1
+X include Y	Y find in X	0.040532881284405776	1
+X treat by Y	Y control X	0.029424539384133645	1
+X result from Y	X mean Y	0.15073884436785223	1
+X involve Y	X refer to Y	0.19422163252320992	1
+X develop into Y	X complicate by Y	0.02893665127954353	1
+X have Y	X develop Y	0.07629025350441257	1
+X treat by Y	Y eliminate X	0.03458633619915254	1
+X develop after Y	X cause by Y	0.12332919583846842	1
+X administer with Y	X combine with Y	0.024104878187342492	1
+X occur in Y	Y present as X	0.08021290129249431	1
+X manifest by Y	Y associate with X	0.05949620953073741	1
+X use for Y	X prescribe for Y	0.0632401864578491	1
+X control with Y	X require Y	0.02018702851547639	1
+X ejaculate Y	X have Y	0.01753408646792085	1
+X help Y	X relieve Y	0.11361426470001146	1
+X kill Y	X use against Y	0.034880804042493406	1
+X associate with Y	X mean Y	0.09439390450050775	1
+X control Y	Y relieve by X	0.03671999181257851	1
+X eradicate Y	Y treat with X	0.022970354061352075	1
+X kill by Y	Y destroy X	0.05432485997494801	1
+X respond to Y	Y administer for X	0.01866186639565858	1
+X use in Y	Y contain X	0.05121645810952997	1
+X combine with Y	Y meet X	0.046568914112585486	1
+X associate with Y	Y occur from X	0.13998897236712918	1
+X decrease Y	X help Y	0.05359791762973472	1
+X control with Y	Y reduce X	0.020124399584914195	1
+X control by Y	Y order for X	0.05635365012438175	1
+X lead to Y	Y produce by X	0.11044969279070976	1
+X produce by Y	X associate with Y	0.11237058318592484	1
+X cure by Y	X respond to Y	0.043044885935765095	1
+X kill by Y	Y kill X	0.07100414265431647	1
+X require Y	X correct with Y	0.01629866993505796	1
+X correct Y	Y require X	0.056149688804001605	1
+X convert into Y	X metabolize to Y	0.015544088060596022	1
+X receive Y	X contain Y	0.07319763367914887	1
+X alleviate Y	X mask Y	0.11655610910942601	1
+X imply Y	X refer to Y	0.17714042897533064	1
+X encounter Y	X meet Y	0.10617898685854185	1
+X follow by Y	Y follow X	0.10286269031738735	1
+X associate with Y	X attribute to Y	0.05938828488036176	1
+X occur after Y	Y produce X	0.07415568345980399	1
+X lead to Y	Y induce by X	0.1328968880378209	1
+X meet Y	Y join with X	0.06544885641471744	1
+X obtain from Y	Y have X	0.06036990556674493	1
+X distinguish from Y	Y differ from X	0.13830623364660316	1
+X compose of Y	X make from Y	0.07280392044794125	1
+X carry by Y	Y carry X	0.0815466992236965	1
+X confound with Y	X simulate Y	0.030123021555870124	1
+X introduce by Y	Y introduce X	0.05381909878283459	1
+X treat by Y	X correct by Y	0.05448325176275288	1
+X die of Y	X die from Y	0.3567442239835075	1
+X require for Y	Y treat by X	0.06853612186723289	1
+X lead to Y	Y precede by X	0.03615482680888825	1
+X prescribe for Y	X bring Y	0.02525058381885193	1
+X mean Y	X result from Y	0.15073884436785204	1
+X use for Y	Y use X	0.14595543762021781	1
+X penetrate by Y	Y penetrate X	0.05880767360834824	1
+X penetrate by Y	Y enter X	0.020613196926493726	1
+X control by Y	Y indicate for X	0.0527114290485938	1
+X give to Y	X use for Y	0.06378128281286252	1
+X achieve with Y	Y use for X	0.04423172947345057	1
+X produce Y	Y produce by X	0.11146716076355867	1
+X use for Y	X reserve for Y	0.07340737481256221	1
+X treat by Y	X overcome by Y	0.030804662737098046	1
+X relieve Y	X mask Y	0.06669701860052954	1
+X alternate with Y	Y give to X	0.052253482878790634	1
+X relieve Y	X help with Y	0.04132365305296081	1
+X administer for Y	Y respond to X	0.01866186639565859	1
+X administer during Y	X use for Y	0.01641598513227705	1
+X bring Y	X prescribe for Y	0.025250583818851927	1
+X license for Y	X be for Y	0.0	1
+X use for Y	X give Y	0.06039038805880958	1
+X be against Y	X use for Y	0.0	1
+X eradicate Y	X kill Y	0.01852842478448839	1
+X cause Y	X attend with Y	0.04910381227880166	1
+X follow Y	X attribute to Y	0.08657546637614348	1
+X offer Y	Y achieve with X	0.02473357834423618	1
+X require Y	Y need for X	0.08788073737396287	1
+X cause by Y	Y develop into X	0.07448758406373802	1
+X cause Y	X develop Y	0.11551794667999979	1
+X treat with Y	Y suppress X	0.06009494928233899	1
+X control with Y	Y take for X	0.030316377718032115	1
+X complicate Y	X occur with Y	0.19815891463930538	1
+X combine with Y	X encounter Y	0.050083763441673555	1
+X overcome by Y	Y relieve X	0.022826982631953978	1
+X result in Y	Y occur with X	0.28673154389936345	1
+X control by Y	Y prescribe for X	0.05289972876209585	1
+X manage with Y	Y alleviate X	0.022286754841147616	1
+X occur with Y	Y present with X	0.1634409656479948	1
+X start before Y	X give before Y	0.053829272773197316	1
+X obtain with Y	Y provide X	0.041339322052556096	1
+X contract Y	X have Y	0.08070012569402063	1
+X suggest Y	Y result in X	0.16671542254114619	1
+X be in Y	X reduce Y	0.0	1
+X provide Y	X induce Y	0.056305011902750654	1
+X associate with Y	X find in Y	0.04304708944932541	1
+X attack with Y	X have Y	0.06614132032370659	1
+X define as Y	X imply Y	0.07811083490552705	1
+X give for Y	X administer for Y	0.038379801627997756	1
+X give for Y	Y correct by X	0.04013492827253903	1
+X contribute to Y	X produce Y	0.12805359088253174	1
+X eliminate Y	Y affect by X	0.09866926235738238	1
+X control Y	X prescribe for Y	0.0512560291210276	1
+X prescribe for Y	X provide Y	0.031034310594154787	1
+X penetrate Y	X fertilize Y	0.05942671013155579	1
+X produce by Y	Y include X	0.05656854494727508	1
+X characterize by Y	X contribute to Y	0.09135253560203883	1
+X refer to Y	X define as Y	0.0932100802472395	1
+X order for Y	Y relieve by X	0.04326297447790226	1
+X require Y	Y relieve X	0.05740114894797777	1
+X relieve Y	X require for Y	0.05461388138870451	1
+X be of Y	X have Y	0.0	1
+X produce by Y	Y give X	0.04869254693837608	1
+X mask Y	X reduce Y	0.07167555823588977	1
+X present with Y	X occur with Y	0.1634409656479948	1
+X occur during Y	X be during Y	0.0	1
+X get Y	X have Y	0.12065509345391194	1
+X occur in Y	Y develop X	0.07409069535964101	1
+X contribute to Y	Y result from X	0.19526686160880302	1
+X complicate Y	X cause Y	0.1249806976525352	1
+X progress to Y	X lead to Y	0.12104671223938261	1
+X associate with Y	X manifest by Y	0.05949620953073742	1
+X administer for Y	Y require X	0.01271274231648749	1
+X be against Y	X eliminate Y	0.0	1
+X suggest Y	Y characterize by X	0.06934821823853082	1
+X prevent Y	Y control with X	0.015908051206145017	1
+X correct Y	X use for Y	0.06230970612781124	1
+X transmit Y	X infect with Y	0.059860085691617174	1
+X be in Y	X indicate Y	0.0	1
+X see in Y	X find in Y	0.15705059199348081	1
+X compose of Y	X contain Y	0.07629247075290427	1
+X prescribe for Y	X give Y	0.019461204960523604	1
+X need for Y	X use in Y	0.07875004814230782	1
+X help Y	X take for Y	0.08813276005829615	1
+X offer Y	Y provide by X	0.04079062743557444	1
+X provide by Y	Y use for X	0.05105435304889275	1
+X be with Y	Y use in X	0.0	1
+X relieve by Y	Y alleviate X	0.01768442185432704	1
+X cure by Y	X prevent by Y	0.057098994641216705	1
+X cause by Y	X follow Y	0.07540293893606168	1
+X follow by Y	X precede Y	0.18631499738174753	1
+X be for Y	Y relieve with X	0.0	1
+X offer Y	Y obtain with X	0.041693576908297524	1
+X use in Y	Y respond to X	0.06704874037541124	1
+X provide Y	Y obtain from X	0.040414812221468074	1
+X occur in Y	Y suggest X	0.10380406125442168	1
+X occur in Y	Y infect with X	0.03251276296895233	1
+X give Y	Y achieve with X	0.01864925631337334	1
+X require for Y	X relieve Y	0.05461388138870451	1
+X indicate for Y	Y provide by X	0.05055380885697568	1
+X give to Y	Y follow by X	0.08566092720935961	1
+X use for Y	X bring Y	0.07163714633222192	1
+X cause by Y	X refer to Y	0.08531358422051437	1
+X expose to Y	X give Y	0.049019133978345314	1
+X reserve for Y	X use for Y	0.07340737481256224	1
+X use in Y	Y give X	0.06122905527120199	1
+X kill Y	Y get X	0.07749575122296211	1
+X alleviate Y	Y treat with X	0.01632912621496548	1
+X be for Y	X order for Y	0.0	1
+X help Y	X decrease Y	0.05359791762973473	1
+X use as Y	Y make from X	0.05740669717903972	1
+X produce Y	X result in Y	0.22893707943326827	1
+X precede by Y	Y lead to X	0.03615482680888824	1
+X have Y	Y be in X	0.0	1
+X predispose to Y	Y cause by X	0.1275625197098384	1
+X spread by Y	X transmit through Y	0.06701482261702739	1
+X occur after Y	X follow Y	0.11274889308521802	1
+X relieve Y	Y treat by X	0.03463231178288815	1
+X affect Y	Y affect in X	0.12997985772986598	1
+X attribute to Y	X relate to Y	0.07995489278506604	1
+X give Y	Y occur in X	0.058863361914414956	1
+X carry Y	Y be in X	0.0	1
+X give to Y	Y alternate with X	0.05225348287879064	1
+X treat with Y	X cure by Y	0.024211838259854096	1
+X develop into Y	X lead to Y	0.10074422969985747	1
+X cause by Y	X produce by Y	0.1976137067864834	1
+X derive from Y	X prepare from Y	0.03894805708922654	1
+X alleviate Y	Y treat by X	0.019840886550073697	1
+X have Y	X ejaculate Y	0.017534086467920852	1
+X need for Y	Y respond to X	0.08360282531699408	1
+X use against Y	X be against Y	0.0	1
+X give to Y	X use in Y	0.07574764477893041	1
+X relieve by Y	X treat by Y	0.035288145339891656	1
+X control with Y	Y help X	0.01812891601404716	1
+X produce in Y	Y produce X	0.15592210799456022	1
+X use as Y	Y contain X	0.05758896030563318	1
+X find Y	X produce Y	0.07886836334159728	1
+X affect Y	Y develop X	0.058138891997066344	1
+X relieve Y	Y control with X	0.014532682254204947	1
+X contain Y	X consist of Y	0.2749147837545725	1
+X use for Y	X offer Y	0.0981232853796317	1
+X follow Y	Y accompany X	0.1408044274396124	1
+X refer to Y	Y associate with X	0.11849065548196319	1
+X accompany by Y	X occur with Y	0.09204748769992363	1
+X come from Y	Y produce X	0.07059541509455129	1
+X give to Y	X result in Y	0.13737414134273535	1
+X produce by Y	Y make X	0.03569129036702227	1
+X treat by Y	Y correct X	0.030467285789727957	1
+X prepare from Y	X contain Y	0.02939925023307665	1
+X prescribe for Y	X recommend for Y	0.11801496427132856	1
+X treat with Y	X manage with Y	0.06217031292756539	1
+X be for Y	X offer Y	0.0	1
+X result from Y	X relate to Y	0.1530307173853511	1
+X cause by Y	Y begin with X	0.08839927217211334	1
+X overcome by Y	X treat by Y	0.030804662737098042	1
+X administer for Y	X recommend for Y	0.07372414193680164	1
+X decrease Y	X alleviate Y	0.13189874529335496	1
+X contribute to Y	Y associate with X	0.13182138128699722	1
+X meet Y	X unite with Y	0.053530390143854134	1
+X indicate Y	Y associate with X	0.14788598884525203	1
+X relieve Y	X administer for Y	0.021226891636168997	1
+X cure by Y	X treat by Y	0.06194786138148664	1
+X occur in Y	Y carry X	0.061862456404921794	1
+X cause Y	X accompany Y	0.14075358982106617	1
+X complicate Y	X cause by Y	0.1344824782248738	1
+X confuse with Y	X confound with Y	0.07803034200309238	1
+X present with Y	X manifest by Y	0.0688151580460314	1
+X get into Y	X enter Y	0.08655817180794824	1
+X characterize by Y	X have Y	0.043256767251475065	1
+X indicate for Y	X prescribe for Y	0.07680430066510571	1
+X suggest Y	Y produce X	0.1062403233628508	1
+X come with Y	X accompany by Y	0.07719671356681494	1
+X take Y	Y use in X	0.0394859688385463	1
+X distinguish from Y	X differ from Y	0.13830623364660313	1
+X complicate with Y	Y be in X	0.0	1
+X result from Y	X follow Y	0.12054804184415943	1
+X produce Y	Y cause by X	0.11174659509373297	1
+X present as Y	Y result from X	0.12755879305822315	1
+X indicate for Y	X be for Y	0.0	1
+X bring Y	X give Y	0.1066051732687667	1
+X respond to Y	Y mask X	0.05322003129885615	1
+X fertilize Y	Y fertilize by X	0.0	1
+X make from Y	Y use as X	0.057406697179039706	1
+X replace Y	X substitute for Y	0.11585650815994099	1
+X begin as Y	Y associate with X	0.06676258950758232	1
+X prevent Y	X fight Y	0.05623302211844343	1
+X eliminate Y	X use against Y	0.03727563821023419	1
+X relieve Y	Y require X	0.05740114894797774	1
+X use for Y	X administer during Y	0.01641598513227705	1
+X use for Y	X be for Y	0.0	1
+X have Y	Y occur in X	0.03920481734085131	1
+X present with Y	X accompany by Y	0.06880743593346855	1
+X mistake for Y	X differ from Y	0.022512491744569808	1
+X associate with Y	X suggest Y	0.135237586192568	1
+X spread by Y	X carry by Y	0.06080569276457316	1
+X afford by Y	Y give X	0.023629371291141302	1
+X see in Y	Y manifest by X	0.04184200415399571	1
+X reduce Y	X kill Y	0.03757115666252236	1
+X cause by Y	X occur in Y	0.09339405182189939	1
+X obtain with Y	Y afford X	0.05318001341720614	1
+X affect with Y	Y affect X	0.0635172453666313	1
+X join with Y	Y combine with X	0.08248611748230224	1
+X enter Y	X pass through Y	0.1754965016592107	1
+X treat with Y	X control by Y	0.028098484516133056	1
+X be for Y	X give Y	0.0	1
+X trigger Y	X precipitate Y	0.20276633654603285	1
+X use in Y	X administer during Y	0.01709978167374128	1
+X manage with Y	X control with Y	0.06092779498007498	1
+X cause Y	X produce Y	0.32794878327756904	1
+X provide Y	X give Y	0.13973196442489896	1
+X obtain with Y	Y use for X	0.05969426986856978	1
+X associate with Y	Y accompany by X	0.055413373523429496	1
+X have Y	X be of Y	0.0	1
+X make Y	X introduce Y	0.08512894043015408	1
+X hydrolyze by Y	Y hydrolyze X	0.016368987284344216	1
+X control by Y	Y cure X	0.02656410433270507	1
+X give to Y	X present with Y	0.10175688056391051	1
+X be for Y	X need for Y	0.0	1
+X contribute to Y	Y relate to X	0.14376479653663848	1
+X follow Y	X associate with Y	0.10083202081886121	1
+X contain Y	Y be in X	0.0	1
+X enter Y	X find in Y	0.08382551989416298	1
+X achieve with Y	Y produce X	0.016544999039965518	1
+X provide by Y	X afford by Y	0.10839802720249987	1
+X cure Y	Y treat with X	0.033082792864531294	1
+X relate to Y	Y characterize by X	0.08203153978833205	1
+X control Y	Y require X	0.09067378970171602	1
+X result in Y	X follow by Y	0.16055674172776227	1
+X associate with Y	Y contribute to X	0.13182138128699722	1
+X associate with Y	Y occur in X	0.176368505677602	1
+X consist of Y	X contain Y	0.27491478375457234	1
+X be in Y	X administer for Y	0.0	1
+X occur in Y	X accompany Y	0.10773620806502221	1
+X control by Y	X require Y	0.0501591614000405	1
+X combine with Y	Y unite with X	0.2177023496070183	1
+X result from Y	X complicate Y	0.21331947922325556	1
+X associate with Y	X relate to Y	0.11846743022926359	1
+X require Y	Y control X	0.09067378970171605	1
+X protect against Y	Y prevent by X	0.08041476974148082	1
+X make by Y	Y produce X	0.0340680320551869	1
+X combine with Y	Y use with X	0.06824319899471394	1
+X produce Y	X stimulate Y	0.11625077336434872	1
+X result in Y	X accompany by Y	0.0901109793226796	1
+X cause by Y	X occur with Y	0.22257272989260563	1
+X derive from Y	X obtain from Y	0.10062155126794613	1
+X have Y	Y obtain from X	0.06036990556674494	1
+X destroy Y	Y kill by X	0.054324859974948035	1
+X produce Y	X develop with Y	0.07244882863826277	1
+X develop for Y	X indicate for Y	0.09193381882464063	1
+X treat with Y	Y eliminate X	0.03553558325504803	1
+X penetrate by Y	Y fertilize X	0.037427932496100075	1
+X have Y	Y affect X	0.06970066514003227	1
+X result from Y	X see in Y	0.028166230536425897	1
+X occur with Y	X accompany Y	0.15659741119523052	1
+X treat with Y	X take Y	0.07333227337317097	1
+X cause Y	X give Y	0.08472656983063225	1
+X present with Y	X present as Y	0.16842426683685355	1
+X occur in Y	X see in Y	0.03000161863020032	1
+X need for Y	X be for Y	0.0	1
+X accompany Y	X produce Y	0.11011931894322785	1
+X confound with Y	Y simulate X	0.030123021555870124	1
+X use in Y	X use during Y	0.07079116878655409	1
+X treat with Y	Y take for X	0.05632065605104213	1
+X substitute for Y	X replace Y	0.11585650815994097	1
+X consist of Y	X prepare from Y	0.029091305110871678	1
+X recommend for Y	X prescribe for Y	0.11801496427132853	1
+X reduce Y	X provide from Y	0.03937431349693466	1
+X use for Y	X provide Y	0.1310957802512108	1
+X cause by Y	X attribute to Y	0.06241396827149484	1
+X follow by Y	X result in Y	0.16055674172776233	1
+X confuse with Y	Y differ from X	0.04088043115775729	1
+X relieve by Y	Y mask X	0.05423624527407243	1
+X include Y	Y act as X	0.06823160414042512	1
+X offer Y	X afford Y	0.15983523371333336	1
+X suffer from Y	Y occur in X	0.03498595502800499	1
+X treat with Y	X require Y	0.09448249021143626	1
+X follow by Y	X produce Y	0.08831291760392196	1
+X be for Y	X relieve Y	0.0	1
+X fertilize by Y	Y fertilize X	0.0	1
+X mask Y	Y treat by X	0.028938349063135613	1
+X involve Y	X mean Y	0.19228856811913747	1
+X unite with Y	X join with Y	0.15495395783440902	1
+X be with Y	Y use for X	0.0	1
+X suppress Y	Y treat with X	0.060094949282338994	1
+X use for Y	Y obtain with X	0.05969426986856978	1
+X begin with Y	Y suggest X	0.10697891875863358	1
+X prepare from Y	X derive from Y	0.03894805708922654	1
+X relieve Y	X use for Y	0.04062443750091012	1
+X relieve by Y	Y cure X	0.022707139723893793	1
+X prescribe for Y	X prevent Y	0.04344356240814598	1
+X indicate Y	Y lead to X	0.19706080093221484	1
+X decrease Y	Y treat with X	0.053580551424730914	1
+X give Y	Y produce by X	0.048692546938376095	1
+X control with Y	X relieve by Y	0.04944046668643709	1
+X prevent Y	X control Y	0.12165500609892553	1
+X reduce Y	X use for Y	0.06366046509566693	1
+X reduce Y	Y respond to X	0.06836293885828074	1
+X manifest as Y	X cause Y	0.05949432218061104	1
+X combine with Y	Y join with X	0.08248611748230224	1
+X follow by Y	Y accompany X	0.10877387632089934	1
+X reduce to Y	X convert into Y	0.11970272575123836	1
+X require for Y	X give for Y	0.11460733291727264	1
+X relieve Y	X take for Y	0.061043447684479155	1
+X cause Y	Y relate to X	0.08358059501532213	1
+X occur with Y	X accompany by Y	0.09204748769992363	1
+X mask Y	Y relieve with X	0.03138032372837789	1
+X die of Y	X suffer from Y	0.1370223403006662	1
+X meet Y	X join with Y	0.06544885641471744	1
+X relieve Y	X be for Y	0.0	1
+X be in Y	X order for Y	0.0	1
+X follow by Y	X accompany by Y	0.10047518332126172	1
+X result from Y	X characterize by Y	0.13642740540215662	1
+X start with Y	X cause Y	0.048095869729788195	1
+X cause by Y	Y complicate by X	0.0815604809523615	1
+X manage with Y	Y control X	0.042371876122705994	1
+X secrete Y	Y produce by X	0.06050859827970508	1
+X indicate Y	X result from Y	0.2403868323209925	1
+X provide Y	X produce Y	0.0850075970529739	1
+X manage with Y	Y use for X	0.05094783360850538	1
+X accompany by Y	X follow Y	0.04903972833882978	1
+X combine with Y	X use with Y	0.06824319899471394	1
+X result in Y	X associate with Y	0.22113739097954455	1
+X occur in Y	X find in Y	0.056636017644013215	1
+X produce Y	Y introduce by X	0.017642670678979847	1
+X cause Y	Y occur from X	0.1336339093118114	1
+X cause by Y	X occur after Y	0.18728371557644108	1
+X use in Y	X prescribe for Y	0.043105116817154	1
+X administer for Y	X reduce Y	0.017406061062249845	1
+X be for Y	X indicate for Y	0.0	1
+X find in Y	X occur in Y	0.05663601764401321	1
+X associate with Y	X complicate with Y	0.01915474575572075	1
+X provide by Y	Y recommend for X	0.06975612276172122	1
+X kill Y	X be against Y	0.0	1
+X occur with Y	X cause Y	0.22407659025634044	1
+X control by Y	Y reduce X	0.03117916433319675	1
+X provide by Y	Y indicate for X	0.05055380885697566	1
+X kill Y	X eradicate Y	0.018528424784488386	1
+X be against Y	Y respond to X	0.0	1
+X have Y	X infect with Y	0.039168902852333216	1
+X find in Y	X obtain from Y	0.07336430500577176	1
+X be for Y	X develop for Y	0.0	1
+X be in Y	X see in Y	0.0	1
+X develop into Y	X associate with Y	0.06616183092459843	1
+X administer for Y	X require for Y	0.0408814711811547	1
+X characterize by Y	Y occur in X	0.04957506588305658	1
+X associate with Y	Y see in X	0.029726220524253475	1
+X show Y	Y occur in X	0.08933941928023723	1
+X be for Y	X reduce Y	0.0	1
+X use in Y	X license for Y	0.007689407840858359	1
+X obtain with Y	Y produce X	0.02459576978789644	1
+X attack Y	X involve Y	0.03901407124875842	1
+X refer to Y	X mean Y	0.17549616510346977	1
+X be for Y	Y respond to X	0.0	1
+X suffer from Y	X get Y	0.08241585052861067	1
+X require for Y	Y respond to X	0.085156359761733	1
+X accompany by Y	X come with Y	0.07719671356681493	1
+X mask Y	X relieve Y	0.06669701860052955	1
+X take for Y	Y control with X	0.030316377718032115	1
+X correct with Y	X require Y	0.016298669935057963	1
+X associate with Y	X occur from Y	0.13998897236712918	1
+X follow Y	X develop from Y	0.040983370210522	1
+X form from Y	Y metabolize to X	0.012618451212490119	1
+X result in Y	Y develop from X	0.0728836211245481	1
+X alleviate Y	Y control with X	0.025053116433251553	1
+X relieve Y	X decrease Y	0.12074209610882396	1
+X be in Y	X characterize by Y	0.0	1
+X occur in Y	Y suffer from X	0.034985955028004986	1
+X need for Y	Y control by X	0.06705247825494542	1
+X find in Y	Y have X	0.07068998153221609	1
+X associate with Y	Y manifest by X	0.05949620953073742	1
+X administer for Y	X relieve Y	0.021226891636168994	1
+X transmit Y	Y carry by X	0.05751609155900976	1
+X cause Y	X present with Y	0.14694757633576078	1
+X suggest Y	X develop into Y	0.06608235174313039	1
+X follow Y	Y suggest X	0.09179003670395741	1
+X treat with Y	Y require for X	0.047906882173061785	1
+X protect against Y	X prevent Y	0.15564574011817892	1
+X characterize by Y	X lead to Y	0.09567988499194395	1
+X give Y	Y obtain from X	0.04237631756023664	1
+X associate with Y	Y define as X	0.03310175253394963	1
+X occur with Y	Y produce X	0.1560859522016776	1
+X aggravate Y	X produce Y	0.09059961207700756	1
+X control with Y	Y order for X	0.02757312021068205	1
+X cause Y	Y see in X	0.02122815187216439	1
+X protect from Y	X reduce Y	0.10890499498197354	1
+X result in Y	X lead to Y	0.44233163850683926	1
+X define as Y	X mean Y	0.06269153873406784	1
+X afford Y	X produce Y	0.08062712891463211	1
+X enter Y	X be in Y	0.0	1
+X result in Y	X present with Y	0.1444572776602919	1
+X manage with Y	Y relieve X	0.031064183981719624	1
+X suggest Y	X produce Y	0.10624032336285079	1
+X carry Y	X infect with Y	0.027833969927526524	1
+X use for Y	X mask Y	0.030180672528855382	1
+X give for Y	X help Y	0.06876163149321908	1
+X be in Y	Y infect with X	0.0	1
+X alleviate Y	X relieve Y	0.1686676650481298	1
+X give to Y	X administer to Y	0.03853836421589292	1
+X treat by Y	Y eradicate X	0.024650076421044356	1
+X administer for Y	X need for Y	0.07284098493340668	1
+X compose of Y	Y use as X	0.04632403381094557	1
+X precede by Y	X herald by Y	0.00964133008730382	1
+X occur during Y	Y characterize by X	0.09861704406800875	1
+X be in Y	X occur in Y	0.0	1
+X present with Y	X occur in Y	0.09303771408613991	1
+X prescribe for Y	X reduce Y	0.028822769925092306	1
+X reduce Y	X control Y	0.13756178696504934	1
+X accompany by Y	Y associate with X	0.055413373523429496	1
+X use for Y	X use in Y	0.1897696568989568	1
+X affect Y	X involve Y	0.21206902197217753	1
+X cause by Y	Y cause X	0.16630183706746143	1
+X manage with Y	Y be for X	0.0	1
+X cause Y	X complicate Y	0.12498069765253521	1
+X be in Y	X affect Y	0.0	1
+X make Y	Y produce in X	0.04287668310534232	1
+X follow by Y	X give to Y	0.0856609272093596	1
+X improve Y	X relieve Y	0.09038464882518663	1
+X give for Y	X provide from Y	0.048561920972636084	1
+X follow Y	X occur from Y	0.07117848263063783	1
+X associate with Y	Y mean X	0.09439390450050775	1
+X prevent Y	X use against Y	0.02905077606570595	1
+X treat with Y	Y control X	0.045008303362590686	1
+X cause by Y	Y induce X	0.12453328397647837	1
+X use in Y	X require for Y	0.07920745413032411	1
+X take for Y	X be for Y	0.0	1
+X unite with Y	X combine with Y	0.21770234960701826	1
+X manufacture Y	Y produce by X	0.06875489913694352	1
+X be in Y	Y contain X	0.0	1
+X accompany with Y	Y associate with X	0.027824850826132407	1
+X imply Y	Y associate with X	0.09730751717915608	1
+X prevent Y	X reduce Y	0.2040119537924411	1
+X relieve with Y	Y give for X	0.018977171528282873	1
+X present with Y	X give to Y	0.10175688056391055	1
+X give Y	Y give to X	0.15927495887175444	1
+X produce Y	X occur with Y	0.15608595220167762	1
+X be with Y	Y indicate for X	0.0	1
+X achieve with Y	Y provide X	0.0260580693248614	1
+X occur in Y	X characterize by Y	0.04957506588305659	1
+X cure by Y	Y cure X	0.02987183949194003	1
+X mean Y	X characterize by Y	0.04292667688537492	1
+X cause Y	Y develop from X	0.058072921963531046	1
+X cause Y	X associate Y	0.08212485842346302	1
+X produce Y	X develop Y	0.15263564604675856	1
+X control by Y	X cure with Y	0.02635216781968547	1
+X characterize by Y	X be with Y	0.0	1
+X mistake for Y	Y mistake for X	0.0	1
+X base on Y	X contain Y	0.06083932223891738	1
+X consist of Y	Y be in X	0.0	1
+X result in Y	X cause Y	0.36122577476846174	1
+X occur after Y	Y associate with X	0.1543777621200643	1
+X predispose to Y	Y associate with X	0.13327508860509846	1
+X result from Y	Y give to X	0.13184765369105797	1
+X control by Y	Y control X	0.09927400691366463	1
+X help Y	X reduce Y	0.07143221249608286	1
+X accompany Y	X occur with Y	0.1565974111952305	1
+X give with Y	Y treat with X	0.0742132627068481	1
+X cause by Y	Y present with X	0.09820379960732104	1
+X associate with Y	X see in Y	0.029726220524253475	1
+X treat Y	X use for Y	0.08774600313893235	1
+X metabolize to Y	Y form from X	0.012618451212490119	1
+X aggravate Y	X cause Y	0.1406405477392493	1
+X be for Y	X give for Y	0.0	1
+X overcome by Y	X relieve by Y	0.055227095460093696	1
+X be in Y	Y control by X	0.0	1
+X administer for Y	X give for Y	0.03837980162799775	1
+X provide Y	Y afford by X	0.034607061840983416	1
+X take for Y	Y treat with X	0.05632065605104213	1
+X help Y	X administer for Y	0.020028076758160585	1
+X encounter Y	Y combine with X	0.05008376344167355	1
+X produce Y	X cause Y	0.3279487832775685	1
+X indicate Y	X see in Y	0.03336398045012274	1
+X help Y	Y respond to X	0.05387495464250594	1
+X combine with Y	X administer with Y	0.024104878187342492	1
+X help Y	Y treat with X	0.041642648462961854	1
+X reduce Y	X use in Y	0.05115693725261764	1
+X relate to Y	X associate with Y	0.11846743022926359	1
+X make from Y	X prepare from Y	0.07728017763917243	1
+X herald by Y	X associate with Y	0.0	1
+X administer for Y	X order for Y	0.07591371859306155	1
+X provide Y	X offer Y	0.24604774268115373	1
+X control with Y	X manage with Y	0.06092779498007498	1
+X occur in Y	X occur with Y	0.18863059186022565	1
+X prescribe for Y	Y achieve with X	0.04081893960871095	1
+X complicate by Y	X progress to Y	0.10618518869400864	1
+X give during Y	X use during Y	0.16015575375046948	1
+X affect with Y	Y develop in X	0.04014148018083786	1
+X help with Y	X relieve Y	0.0413236530529608	1
+X reduce Y	X need for Y	0.052035289041136835	1
+X use for Y	X reduce Y	0.06366046509566692	1
+X treat with Y	X control with Y	0.03372359813887722	1
+X occur in Y	X develop in Y	0.21026990760048966	1
+X respond to Y	Y require for X	0.08515635976173302	1
+X derive from Y	X isolate from Y	0.0713540700891031	1
+X follow Y	X cause by Y	0.07540293893606166	1
+X inject into Y	X fertilize Y	0.0786290628499935	1
+X eradicate Y	Y treat by X	0.024650076421044356	1
+X cause Y	Y occur with X	0.22407659025634064	1
+X complicate Y	Y follow by X	0.07890753176168372	1
+X produce Y	X release Y	0.1237367336138518	1
+X be for Y	Y manage with X	0.0	1
+X be for Y	Y provide by X	0.0	1
+X produce Y	Y accompany X	0.11011931894322773	1
+X respond to Y	X relieve by Y	0.053140973502411024	1
+X produce Y	X accompany by Y	0.04529930424401434	1
+X see in Y	X result from Y	0.028166230536425904	1
+X follow by Y	Y associate with X	0.09973600596533996	1
+X cause by Y	X develop after Y	0.12332919583846845	1
+X penetrate Y	X enter Y	0.11893155650200136	1
+X use for Y	X decrease Y	0.046646717046062304	1
+X cause Y	Y be from X	0.0	1
+X associate with Y	X come with Y	0.04627203631313725	1
+X develop in Y	X be in Y	0.0	1
+X develop for Y	X use in Y	0.05689742560869931	1
+X cause Y	X predispose to Y	0.12192372363735775	1
+X cause by Y	X accompany Y	0.1008010566966321	1
+X control Y	Y treat by X	0.029424539384133634	1
+X result from Y	Y suggest X	0.19243395611594324	1
+X cause by Y	X develop from Y	0.09015451469776511	1
+X reduce Y	X administer for Y	0.01740606106224984	1
+X prevent Y	Y control by X	0.03095355079729066	1
+X infect with Y	Y infect X	0.10022701719344168	1
+X use for Y	Y achieve with X	0.04423172947345059	1
+X protect against Y	X protect from Y	0.2681726295297261	1
+X provide Y	X use for Y	0.1310957802512108	1
+X cause by Y	Y follow by X	0.12369748522867917	1
+X expose to Y	X develop Y	0.04775163299570292	1
+X recommend for Y	X give for Y	0.08642393626698358	1
+X define as Y	X cause by Y	0.03379374876299384	1
+X relieve by Y	Y require for X	0.04331433416943242	1
+X confuse with Y	Y resemble X	0.027916467750846042	1
+X develop for Y	X use for Y	0.10619131264960316	1
+X decrease Y	X reduce Y	0.3572715911885024	1
+X respond to Y	Y use for X	0.08538985711737629	1
+X obtain from Y	Y give X	0.04237631756023664	1
+X associate with Y	Y give to X	0.10027581357068426	1
+X accompany by Y	X accompany with Y	0.10679695769691523	1
+X develop Y	X produce Y	0.15263564604675853	1
+X metabolize by Y	X metabolize in Y	0.17430431092660176	1
+X treat with Y	X relieve with Y	0.01290319386927891	1
+X obtain with Y	Y bring X	0.03549994620825902	1
+X produce Y	X present as Y	0.07792979587437117	1
+X afford Y	Y obtain with X	0.053180013417206136	1
+X penetrate by Y	Y inject into X	0.0472394904999221	1
+X relieve with Y	X control by Y	0.020762706618850848	1
+X consist of Y	X make from Y	0.030602381795158114	1
+X relieve Y	X be in Y	0.0	1
+X have Y	X provide Y	0.05567965113137566	1
+X suggest Y	Y consist of X	0.06090123961771934	1
+X join with Y	Y encounter X	0.09238084386267971	1
+X suggest Y	Y associate with X	0.135237586192568	1
+X prepare from Y	X consist of Y	0.02909130511087168	1
+X result in Y	X characterize by Y	0.11294826375078706	1
+X suggest Y	Y be in X	0.0	1
+X prevent Y	X protect against Y	0.15564574011817892	1
+X cause Y	X manifest as Y	0.05949432218061102	1
+X treat by Y	Y relieve X	0.03463231178288815	1
+X control with Y	Y mask X	0.03352377545418541	1
+X associate with Y	Y result from X	0.25102811085219273	1
+X use as Y	Y prepare from X	0.03912100375537048	1
+X inhibit Y	Y inhibit by X	0.1239500605058622	1
+X kill Y	Y respond to X	0.029413898799632705	1
+X prevent Y	X relieve Y	0.14916765731665563	1
+X relieve by Y	Y administer for X	0.023592554218000657	1
+X carry Y	X spread Y	0.11753287954742986	1
+X introduce Y	Y introduce by X	0.05381909878283458	1
+X follow by Y	X lead to Y	0.1287784188928101	1
+X produce by Y	X obtain from Y	0.0680786688286609	1
+X produce by Y	X produce in Y	0.14597677543897608	1
+X relieve with Y	X relieve by Y	0.056942991008690276	1
+X achieve with Y	Y bring X	0.028031939451860437	1
+X metabolize to Y	X convert into Y	0.015544088060596024	1
+X release into Y	X enter Y	0.01729432538219216	1
+X use with Y	Y combine with X	0.06824319899471394	1
+X offer Y	X produce Y	0.06701173791916143	1
+X accompany Y	Y develop with X	0.08494294717354743	1
+X appear as Y	X characterize by Y	0.056904850807614316	1
+X secrete Y	X produce Y	0.11504805015133139	1
+X consist of Y	X characterize by Y	0.033736333938468435	1
+X metabolize to Y	X convert to Y	0.025682167508897655	1
+X be in Y	X help Y	0.0	1
+X inhibit Y	X prevent Y	0.18877550372237167	1
+X lead to Y	X predispose to Y	0.1517533823010376	1
+X occur in Y	X attack Y	0.06574534338792376	1
+X manage with Y	X control by Y	0.06292054019203892	1
+X discover Y	X find Y	0.12492430609751584	1
+X control by Y	X treat with Y	0.028098484516133063	1
+X lead to Y	X develop into Y	0.10074422969985745	1
+X transmit through Y	Y transmit X	0.08247204002592455	1
+X characterize by Y	Y be with X	0.0	1
+X occur with Y	Y accompany by X	0.09204748769992363	1
+X reach Y	X enter Y	0.17386582442010826	1
+X be for Y	X use for Y	0.0	1
+X suffer from Y	Y be in X	0.0	1
+X manifest by Y	X lead to Y	0.06868566726611897	1
+X relieve by Y	Y use for X	0.03492060766816827	1
+X take for Y	X reduce Y	0.05063025703976775	1
+X provide Y	X contain Y	0.1097148425746916	1
+X reduce Y	X take for Y	0.05063025703976772	1
+X afford by Y	Y provide X	0.034607061840983416	1
+X cause Y	Y be in X	0.0	1
+X simulate Y	X resemble Y	0.10603392476982047	1
+X transmit by Y	Y carry X	0.019853570095394037	1
+X suggest Y	Y have X	0.06677064686609425	1
+X be in Y	Y complicate with X	0.0	1
+X produce Y	X manufacture Y	0.06238535637395674	1
+X fight Y	X prevent Y	0.05623302211844345	1
+X produce by Y	Y lead to X	0.11044969279070967	1
+X occur in Y	X affect Y	0.15867211003256734	1
+X use for Y	X need for Y	0.1510091515073706	1
+X associate with Y	X occur during Y	0.15031278937846357	1
+X order for Y	X prescribe for Y	0.09180633307772833	1
+X treat with Y	Y alleviate X	0.01632912621496548	1
+X manifest by Y	X produce Y	0.04245637329796899	1
+X associate with Y	X herald by Y	0.0	1
+X prescribe for Y	Y require X	0.03271306050732484	1
+X use for Y	Y correct by X	0.023777279648327217	1
+X indicate for Y	X indicate in Y	0.1451730993272299	1
+X give Y	X be for Y	0.0	1
+X meet Y	Y unite with X	0.053530390143854134	1
+X herald by Y	X precede by Y	0.00964133008730382	1
+X combine with Y	X contain Y	0.10251376653593593	1
+X produce Y	X follow by Y	0.0883129176039219	1
+X cause Y	Y induce by X	0.10928514241291115	1
+X use in Y	X give for Y	0.07644173739983073	1
+X provide by Y	Y give X	0.021269428237985562	1
+X affect by Y	Y be against X	0.0	1
+X prevent by Y	Y eliminate X	0.07329694893800275	1
+X relieve Y	Y control by X	0.03361592715445489	1
+X complicate by Y	X follow by Y	0.03958521402276926	1
+X inactivate Y	Y inactivate by X	0.0	1
+X use as Y	X have Y	0.06852264436348177	1
+X recommend for Y	X use for Y	0.08422452944516642	1
+X transmit by Y	Y infect with X	0.04580682132907757	1
+X accompany by Y	Y cause by X	0.09403293117382605	1
+X use for Y	X correct Y	0.062309706127811275	1
+X find in Y	Y develop X	0.07505411604345644	1
+X mistake for Y	Y distinguish from X	0.05220514331719402	1
+X result from Y	X suggest Y	0.19243395611594322	1
+X help Y	X need for Y	0.06870069558914628	1
+X reduce Y	Y manage with X	0.017672641010969353	1
+X kill Y	Y die from X	0.011376543468668386	1
+X relate to Y	X cause by Y	0.10773002494221738	1
+X treat with Y	Y give with X	0.0742132627068481	1
+X control by Y	Y help X	0.032548865148642185	1
+X relieve by Y	X overcome by Y	0.055227095460093696	1
+X cause Y	X manifest by Y	0.05403975225181289	1
+X use for Y	X relieve Y	0.04062443750091011	1
+X die of Y	X develop Y	0.058345143668902415	1
+X improve Y	Y treat with X	0.046166524733427555	1
+X result in Y	Y cause by X	0.21162977684652676	1
+X require Y	X control by Y	0.05015916140004052	1
+X achieve with Y	Y offer X	0.02473357834423618	1
+X control by Y	Y be against X	0.0	1
+X result in Y	X suggest Y	0.16671542254114619	1
+X present as Y	Y occur in X	0.08021290129249431	1
+X suggest Y	X accompany Y	0.123235464031228	1
+X follow Y	Y lead to X	0.10232408554585565	1
+X result in Y	Y result from X	0.3741060005113911	1
+X cause Y	X affect Y	0.14582602306226128	1
+X result in Y	Y indicate X	0.199619535520755	1
+X prescribe for Y	X indicate for Y	0.07680430066510571	1
+X mask Y	Y manage with X	0.04004572755915658	1
+X indicate for Y	X afford Y	0.047362175775551574	1
+X recommend for Y	X provide Y	0.0449926688906678	1
+X help Y	Y relieve by X	0.026987460354187726	1
+X relieve with Y	X treat with Y	0.01290319386927891	1
+X cause by Y	X complicate Y	0.13448247822487383	1
+X cause Y	Y occur after X	0.12114425852041867	1
+X be in Y	Y achieve with X	0.0	1
+X relieve by Y	Y order for X	0.043262974477902255	1
+X indicate Y	Y accompany by X	0.06772570258081921	1
+X induce Y	X produce Y	0.20679404364351747	1
+X relieve by Y	Y reduce X	0.022400619949727307	1
+X affect by Y	Y affect X	0.1019940580084657	1
+X occur from Y	Y lead to X	0.15705672622503555	1
+X use for Y	X use as Y	0.16760552075471244	1
+X use for Y	X develop for Y	0.10619131264960317	1
+X occur in Y	X involve Y	0.14441996862110804	1
+X develop Y	Y find in X	0.07505411604345641	1
+X correct by Y	Y give for X	0.04013492827253903	1
+X suggest Y	X indicate Y	0.2436413200758438	1
+X use against Y	X eliminate Y	0.03727563821023419	1
+X respond to Y	X require Y	0.12349921825531344	1
+X contain Y	X base on Y	0.060839322238917394	1
+X associate with Y	X develop from Y	0.0750792623278826	1
+X use against Y	Y control with X	0.036156753052047824	1
+X recommend for Y	X afford Y	0.04575884585853187	1
+X accompany by Y	Y accompany by X	0.0	1
+X give to Y	X associate with Y	0.10027581357068426	1
+X transmit by Y	Y transmit X	0.11757354873313285	1
+X follow Y	Y give to X	0.10474656731138397	1
+X result from Y	Y contribute to X	0.195266861608803	1
+X develop in Y	X affect Y	0.13445590830311316	1
+X involve Y	X attack Y	0.039014071248758414	1
+X complicate Y	Y complicate with X	0.06274205625305221	1
+X cure with Y	Y control X	0.006738318517682823	1
+X suggest Y	Y present with X	0.10039405903400332	1
+X correct by Y	X treat by Y	0.05448325176275288	1
+X administer before Y	X give before Y	0.0	1
+X use as Y	X employ as Y	0.1322612932574217	1
+X develop after Y	Y cause X	0.06015036238833546	1
+X require Y	X cure by Y	0.022386735680276427	1
+X be against Y	X kill Y	0.0	1
+X spread by Y	Y transmit X	0.04986307025403486	1
+X provide Y	X bring Y	0.07594747663481934	1
+X control with Y	Y provide from X	0.029721721055450637	1
+X cause Y	X involve Y	0.18094161409221676	1
+X cause by Y	Y progress to X	0.11009199667665326	1
+X reduce Y	Y treat with X	0.05246627118526839	1
+X manifest by Y	Y indicate X	0.052864813525664085	1
+X cure Y	Y treat by X	0.03274715567827711	1
+X control with Y	Y treat X	0.017128880128884215	1
+X require Y	X relieve by Y	0.02952759094602043	1
+X control Y	X indicate for Y	0.05000463506967565	1
+X prescribe for Y	X cure Y	0.08849023387572932	1
+X obtain from Y	X occur in Y	0.042974525083470584	1
+X cause by Y	X characterize by Y	0.1088731167242814	1
+X use in Y	Y use X	0.15423739614844442	1
+X prevent by Y	X treat by Y	0.06930151690644507	1
+X relieve Y	X control Y	0.08242500893170053	1
+X find in Y	X isolate from Y	0.028905396253635297	1
+X be in Y	Y manage with X	0.0	1
+X treat with Y	Y improve X	0.046166524733427555	1
+X be in Y	X suggest Y	0.0	1
+X alleviate Y	Y control by X	0.034889235174201554	1
+X accompany by Y	Y follow X	0.04903972833882978	1
+X cause Y	Y attribute to X	0.04787629768348515	1
+X control by Y	Y be in X	0.0	1
+X give to Y	Y associate with X	0.10027581357068426	1
+X indicate Y	Y result in X	0.199619535520755	1
+X turn to Y	X develop into Y	0.05045839023492255	1
+X combine with Y	Y combine with X	0.0	1
+X transmit via Y	X transmit through Y	0.04544185859196644	1
+X suggest Y	Y start with X	0.07772588078629881	1
+X reduce Y	X help Y	0.07143221249608284	1
+X lead to Y	X manifest by Y	0.068685667266119	1
+X control Y	X prevent Y	0.1216550060989256	1
+X cause Y	X exacerbate Y	0.08898615927983607	1
+X occur in Y	Y characterize by X	0.04957506588305659	1
+X bring Y	Y obtain with X	0.03549994620825901	1
+X cause by Y	Y manifest as X	0.09888985076052138	1
+X indicate Y	Y present as X	0.07379009625048906	1
+X begin as Y	X cause Y	0.0733052016933678	1
+X provide Y	X have Y	0.05567965113137567	1
+X obtain with Y	Y prescribe for X	0.05526464092104592	1
+X produce Y	X afford Y	0.0806271289146322	1
+X manifest as Y	Y result from X	0.11130947440249295	1
+X make Y	X manufacture Y	0.05016949079232092	1
+X carry Y	X transmit Y	0.07832790420234964	1
+X relieve with Y	Y help X	0.01302600655960658	1
+X occur after Y	X cause by Y	0.18728371557644108	1
+X control with Y	Y eliminate X	0.02717329671089903	1
+X suppress Y	X reduce Y	0.14037797316370473	1
+X produce Y	Y accompany by X	0.04529930424401434	1
+X achieve with Y	Y recommend for X	0.042634743078198784	1
+X begin with Y	X characterize by Y	0.0944391357888861	1
+X transmit from Y	Y have X	0.020415166422854302	1
+X suggest Y	X cause Y	0.14093791882248113	1
+X cure by Y	Y relieve X	0.007653494337868659	1
+X convert into Y	Y derive from X	0.08873998767256658	1
+X afford Y	X bring Y	0.12312911970922628	1
+X manifest by Y	X associate with Y	0.05949620953073741	1
+X treat with Y	Y be against X	0.0	1
+X reduce Y	X order for Y	0.016246912859277884	1
+X give for Y	Y require X	0.07943790870256547	1
+X cure with Y	X control with Y	0.01879132876914204	1
+X indicate for Y	Y be with X	0.0	1
+X control Y	Y manage with X	0.042371876122705994	1
+X control by Y	X treat by Y	0.05299342823918197	1
+X require Y	Y prevent X	0.1436974802583515	1
+X complicate by Y	X develop into Y	0.02893665127954353	1
+X alleviate Y	Y relieve with X	0.03471331407585381	1
+X use as Y	Y use as X	0.0	1
+X use for Y	X give for Y	0.11276500325040112	1
+X use in Y	X administer to Y	0.024196067895114932	1
+X affect by Y	Y be in X	0.0	1
+X be with Y	Y affect X	0.0	1
+X require Y	Y give for X	0.07943790870256541	1
+X respond to Y	X manage with Y	0.04675275382369543	1
+X result in Y	Y associate with X	0.22113739097954455	1
+X fertilize Y	Y penetrate by X	0.03742793249610007	1
+X fertilize by Y	Y penetrate X	0.0	1
+X cause Y	X occur with Y	0.22407659025634064	1
+X produce Y	Y come from X	0.07059541509455133	1
+X manifest as Y	Y associate with X	0.06946954891330681	1
+X need for Y	Y control with X	0.05767020409070689	1
+X cause by Y	Y lead to X	0.16857199888635807	1
+X make from Y	X contain Y	0.022831190373956298	1
+X control by Y	Y relieve X	0.03361592715445489	1
+X produce Y	X discharge Y	0.056611932426711004	1
+X relieve Y	Y overcome by X	0.022826982631953978	1
+X attribute to Y	X associate with Y	0.05938828488036176	1
+X follow Y	Y produce X	0.10009578532704498	1
+X order for Y	X need for Y	0.08478464245932177	1
+X involve Y	X affect Y	0.21206902197217753	1
+X accompany Y	X complicate Y	0.08924327081561466	1
+X follow Y	X accompany Y	0.14080442743961244	1
+X produce Y	X provide Y	0.0850075970529739	1
+X affect by Y	X kill by Y	0.04351288736456768	1
+X order for Y	X use for Y	0.051150961616440505	1
+X provide Y	X prescribe for Y	0.031034310594154787	1
+X use for Y	Y include X	0.07269129414680785	1
+X cure Y	Y require X	0.0324753975592061	1
+X control by Y	Y mask X	0.050761211389029344	1
+X follow Y	X result from Y	0.12054804184415945	1
+X follow Y	Y complicate X	0.07250144925145993	1
+X treat by Y	Y need for X	0.04596103354879605	1
+X prevent Y	X inhibit Y	0.18877550372237165	1
+X produce Y	X manifest by Y	0.04245637329796897	1
+X include Y	X know as Y	0.01248434765554141	1
+X be in Y	Y suffer from X	0.0	1
+X recommend for Y	Y use X	0.027451572496043457	1
+X base on Y	X compose of Y	0.04758842268448064	1
+X lead to Y	X characterize by Y	0.09567988499194395	1
+X bring Y	Y achieve with X	0.028031939451860433	1
+X occur from Y	Y associate with X	0.1399889723671292	1
+X cover Y	Y treat with X	0.027505633072242613	1
+X characterize by Y	X result from Y	0.1364274054021566	1
+X produce by Y	Y release X	0.06966024275050622	1
+X occur from Y	Y result in X	0.20533324710732637	1
+X associate with Y	X follow by Y	0.09973600596533995	1
+X eliminate Y	X be against Y	0.0	1
+X require for Y	X be for Y	0.0	1
+X develop Y	Y cause by X	0.05651000421402846	1
+X correct with Y	X treat by Y	0.013518391450761679	1
+X result in Y	X contribute to Y	0.26114200610769234	1
+X relieve Y	Y manage with X	0.03106418398171961	1
+X cause by Y	Y accompany by X	0.09403293117382608	1
+X contract Y	X get Y	0.06961465560941332	1
+X cause by Y	X see in Y	0.028500017096932003	1
+X cause by Y	Y predispose to X	0.12756251970983837	1
+X meet Y	Y combine with X	0.046568914112585486	1
+X affect Y	Y affect with X	0.0635172453666313	1
+X respond to Y	Y eliminate X	0.07848140565944227	1
+X cure Y	Y relieve by X	0.022707139723893797	1
+X kill Y	Y die of X	0.023909216562197386	1
+X develop from Y	X follow Y	0.04098337021052201	1
+X progress to Y	X complicate by Y	0.10618518869400867	1
+X mean Y	X cause Y	0.13896103605426519	1
+X increase Y	X cause Y	0.23614047044036063	1
+X overcome by Y	X treat with Y	0.025596139463507507	1
+X accompany by Y	Y complicate X	0.05763839725186949	1
+X transmit by Y	X spread through Y	0.05260505087747873	1
+X introduce by Y	Y produce X	0.017642670678979847	1
+X achieve with Y	Y indicate for X	0.04132487594315576	1
+X break Y	X digest Y	0.0790391344839055	1
+X be during Y	X occur during Y	0.0	1
+X be with Y	X characterize by Y	0.0	1
+X penetrate by Y	X fertilize by Y	0.01106426526680726	1
+X prevent Y	Y require X	0.1436974802583515	1
+X manage with Y	Y prescribe for X	0.027557299920191642	1
+X relieve by Y	X control with Y	0.04944046668643709	1
+X treat by Y	Y alleviate X	0.0198408865500737	1
+X cure Y	Y control by X	0.026564104332705077	1
+X treat by Y	Y cure X	0.03274715567827711	1
+X help Y	X alleviate Y	0.06504778990228167	1
+X develop Y	X expose to Y	0.04775163299570291	1
+X infect with Y	X transmit Y	0.059860085691617174	1
+X characterize by Y	X cause by Y	0.10887311672428145	1
+X accompany Y	Y follow X	0.14080442743961247	1
+X attribute to Y	X cause by Y	0.062413968271494834	1
+X need for Y	Y treat by X	0.045961033548796056	1
+X occur in Y	Y transmit X	0.041018128314508746	1
+X follow by Y	Y cause by X	0.12369748522867917	1
+X exacerbate Y	X cause Y	0.08898615927983605	1
+X treat with Y	Y recommend for X	0.03683803035426665	1
+X involve Y	X cause Y	0.18094161409221668	1
+X develop Y	X have Y	0.07629025350441254	1
+X convert into Y	Y form from X	0.08648967051042145	1
+X reduce to Y	X convert to Y	0.07495690209272307	1
+X discover Y	X invent Y	0.13157274801349078	1
+X suggest Y	X occur in Y	0.10380406125442171	1
+X be against Y	Y control by X	0.0	1
+X see in Y	Y produce X	0.03631903266243092	1
+X follow by Y	Y alternate with X	0.07903123028184354	1
+X be in Y	X relieve Y	0.0	1
+X require Y	X respond to Y	0.12349921825531342	1
+X infect with Y	Y find in X	0.030778559798771164	1
+X transmit Y	Y occur in X	0.04101812831450877	1
+X control with Y	X control by Y	0.08550568695843362	1
+X use for Y	X treat Y	0.08774600313893234	1
+X cause by Y	Y associate with X	0.18444266722856245	1
+X follow Y	Y precede X	0.1353093330709432	1
+X reduce Y	Y relieve with X	0.0046656059803077445	1
+X unite with Y	Y combine with X	0.21770234960701826	1
+X expose to Y	X protect from Y	0.17892100828924498	0
+X differ from Y	Y resemble X	0.22669930113298026	0
+X distinguish from Y	Y associate with X	0.07674355432328242	0
+X know as Y	X resemble Y	0.03104475960673037	0
+X protect from Y	X expose to Y	0.178921008289245	0
+X associate with Y	Y occur X	0.12776124185195328	0
+X characterize by Y	Y distinguish from X	0.06083863270192532	0
+X distinguish from Y	Y have X	0.05956091131086753	0
+X derive from Y	X kill Y	0.04793211018780082	0
+X occur in Y	Y occur with X	0.18863059186022565	1
+X include Y	Y differ from X	0.14203648705387212	0
+X have Y	Y distinguish from X	0.05956091131086749	0
+X produce by Y	X destroy Y	0.08699976096926323	0
+X derive from Y	X convert to Y	0.05762613664873	0
+X be in Y	X contain Y	0.0	0
+X be in Y	X have Y	0.0	0
+X derive from Y	X be against Y	0.0	0
+X contain Y	X be in Y	0.0	0
+X include Y	Y substitute for X	0.03840933580963064	0
+X resemble Y	Y differentiate from X	0.044889857174649335	0
+X produce Y	Y secrete by X	0.009847718057281364	1
+X give Y	X bring Y	0.1066051732687666	1
+X simulate Y	X confound with Y	0.030123021555870117	0
+X convert to Y	X derive from Y	0.05762613664873002	0
+X produce Y	Y kill X	0.05899443082905431	0
+X treat by Y	Y produce X	0.02973564109959863	0
+X be against Y	X derive from Y	0.0	0
+X resemble Y	Y confuse with X	0.02791646775084603	0
+X distinguish from Y	Y confound with X	0.07397810491149764	0
+X associate with Y	Y distinguish from X	0.0767435543232824	0
+X be in Y	Y occur in X	0.0	0
+X avoid in Y	X use in Y	0.0761546847195386	0
+X infect with Y	Y occur in X	0.032512762968952336	1
+X prevent Y	X produce Y	0.168922461600966	0
+X differentiate from Y	Y resemble X	0.044889857174649335	0
+X resemble Y	X confound with Y	0.029323903865686674	0
+X kill Y	X derive from Y	0.04793211018780082	0
+X get Y	Y kill X	0.07749575122296211	0
+X contract Y	X die of Y	0.15144083947113884	0
+X include Y	X confuse with Y	0.017675163786693173	0
+X differ from Y	Y include X	0.1420364870538721	0
+X substitute for Y	Y include X	0.03840933580963064	0
+X be against Y	Y produce X	0.0	0
+X define as Y	Y associate with X	0.03310175253394963	1
+X produce Y	Y use in X	0.05972017967747226	0
+X produce by Y	X be against Y	0.0	0
+X simulate Y	X differ from Y	0.09273316513296154	0
+X mimic Y	Y differentiate from X	0.063732636587176	0
+X characterize by Y	Y include X	0.04353274668248799	0
+X correct Y	X indicate for Y	0.05818979384843431	0
+X expose to Y	X die of Y	0.08585364512064077	0
+X resemble Y	X know as Y	0.031044759606730372	0
+X occur Y	Y associate with X	0.12776124185195334	0
+X resemble Y	X distinguish from Y	0.10128622019443882	0
+X associate with Y	Y find in X	0.04304708944932541	1
+X confuse with Y	X include Y	0.017675163786693173	0
+X produce by Y	X kill Y	0.03421703636910302	0
+X produce Y	Y give to X	0.16382077502777082	0
+X contract Y	X die from Y	0.11796134796690066	0
+X be in Y	Y find in X	0.0	0
+X distinguish from Y	X characterize by Y	0.060838632701925306	0
+X produce Y	Y be against X	0.0	0
+X resemble Y	Y distinguish from X	0.10128622019443882	0
+X use in Y	Y produce X	0.05972017967747221	0
+X have Y	X be in Y	0.0	0
+X make Y	Y produce by X	0.03569129036702226	1
+X suffer from Y	X die of Y	0.1370223403006663	0
+X treat with Y	X produce Y	0.07103591431629057	0
+X destroy Y	X produce by Y	0.08699976096926323	0
+X simulate Y	Y confound with X	0.03012302155587012	0
+X distinguish from Y	X associate with Y	0.07674355432328242	0
+X give to Y	Y produce X	0.16382077502777065	0
+X distinguish from Y	X confound with Y	0.07397810491149764	0
+X develop Y	X die of Y	0.058345143668902394	0
+X differ from Y	X confound with Y	0.04090158429672189	0
+X characterize by Y	X distinguish from Y	0.06083863270192532	0
+X obtain with Y	Y offer X	0.041693576908297524	1
+X produce Y	X prevent Y	0.16892246160096608	0
+X resemble Y	Y differ from X	0.22669930113298026	0
+X indicate for Y	X correct Y	0.05818979384843431	0
+X distinguish from Y	X resemble Y	0.10128622019443881	0
+X have Y	X die of Y	0.06987766585793165	0
+X destroy Y	X derive from Y	0.1015298481078204	0
+X kill Y	X produce by Y	0.03421703636910301	0
+X associate with Y	X distinguish from Y	0.0767435543232824	0
+X occur in Y	Y be in X	0.0	0
+X contract Y	Y kill X	0.025765207144045274	0
+X prescribe for Y	X control Y	0.051256029121027606	1
+X resemble Y	X differ from Y	0.22669930113298026	0
+X produce Y	Y destroy X	0.112232869906284	0
+X constrict Y	X dilate Y	0.20559223619462344	0
+X produce Y	X treat with Y	0.0710359143162906	0
+X be against Y	X produce by Y	0.0	0
+X dilate Y	X constrict Y	0.2055922361946234	0
+X use in Y	X avoid in Y	0.07615468471953861	0
+X get Y	X die of Y	0.05838953370307759	0
+X produce Y	Y treat by X	0.029735641099598635	0
+X simulate Y	Y distinguish from X	0.08590112879540855	0
+X occur with Y	Y result in X	0.28673154389936323	1
+X kill Y	Y produce X	0.058994430829054284	0
+X derive from Y	X destroy Y	0.10152984810782043	0
+X distinguish from Y	Y characterize by X	0.060838632701925306	0
+X resemble Y	X confuse with Y	0.02791646775084603	0
+X find in Y	Y be in X	0.0	0
+X destroy Y	Y produce X	0.11223286990628387	0
+X convert to Y	Y convert to X	0.0	0
+X have Y	Y kill X	0.056151842609021056	0
+X differentiate from Y	Y mimic X	0.063732636587176	0
+X get Y	X die from Y	0.036861416427286645	0
+X progress to Y	X associate with Y	0.10769019019367143	1
+X need for Y	X control Y	0.09613179418317076	1
+X recommend for Y	X administer for Y	0.07372414193680163	1
+X correct by Y	X treat with Y	0.01822841318904911	1
+X correct by Y	X correct with Y	0.05513509916077615	1
+X consist of Y	Y use as X	0.0617588174451888	1
+X alleviate Y	Y respond to X	0.040176447625889566	1
+X associate with Y	Y refer to X	0.11849065548196322	1
+X eradicate Y	X eliminate Y	0.11260663322578938	1
+X relieve with Y	Y mask X	0.03138032372837788	1
+X have Y	X use as Y	0.06852264436348177	1
+X secrete by Y	X produce by Y	0.07286455614071301	1
+X begin as Y	Y complicate X	0.09646930184845594	1
+X control with Y	Y prevent X	0.015908051206145017	1
+X be in Y	X cause by Y	0.0	1
+X present with Y	Y suggest X	0.1003940590340033	1
+X eliminate Y	X prevent Y	0.12804782857217745	1
+X reduce Y	X indicate for Y	0.03843826257204292	1
+X treat with Y	Y order for X	0.02923513747882194	1
+X be after Y	X follow Y	0.0	1
+X reduce Y	X relieve Y	0.1336250363198756	1
+X alleviate Y	X decrease Y	0.131898745293355	1
+X reduce Y	Y control by X	0.031179164333196743	1
+X characterize by Y	Y result from X	0.1364274054021566	1
+X contain Y	X have Y	0.04563253868002535	1
+X follow Y	X characterize by Y	0.030854887546181098	1
+X produce Y	X secrete Y	0.11504805015133136	1
+X affect by Y	Y eradicate X	0.08153682009716297	1
+X derive from Y	Y use as X	0.06955294472488498	1
+X characterize by Y	Y cause X	0.07533815157886292	1
+X start with Y	X characterize by Y	0.05424675837306587	1
+X enter Y	X inject into Y	0.039879043413657125	1
+X prevent Y	X prescribe for Y	0.04344356240814598	1
+X associate with Y	X produce by Y	0.11237058318592487	1
+X treat Y	Y treat with X	0.10760583721873966	1
+X produce Y	X increase Y	0.18305434186052064	1
+X fertilize Y	X enter Y	0.017907136165030854	1
+X make from Y	X consist of Y	0.030602381795158104	1
+X follow by Y	Y develop after X	0.08486168666857812	1
+X suggest Y	Y lead to X	0.18812000596961193	1
+X relieve by Y	Y relieve X	0.04398414050677335	1
+X administer to Y	X use in Y	0.024196067895114925	1
+X combine with Y	X meet Y	0.046568914112585486	1
+X manifest by Y	Y cause by X	0.076414961675855	1
+X treat with Y	X correct with Y	0.018347865968185523	1
+X release Y	Y produce by X	0.06966024275050621	1
+X relate to Y	Y cause X	0.0835805950153222	1
+X require for Y	X use in Y	0.07920745413032405	1
+X complicate with Y	Y complicate X	0.0627420562530522	1
+X penetrate Y	X inject into Y	0.09358810940506941	1
+X order for Y	Y control by X	0.05635365012438175	1
+X contribute to Y	Y cause by X	0.12133138059892892	1
+X differ from Y	Y differ from X	0.0	1
+X associate with Y	Y manifest as X	0.06946954891330681	1
+X see in Y	Y characterize by X	0.030392217234955433	1
+X need for Y	X give for Y	0.1060230032961725	1
+X precipitate by Y	Y cause X	0.021286789494818527	1
+X result from Y	X produce by Y	0.18590773051831266	1
+X associate with Y	Y result in X	0.22113739097954457	1
+X describe as Y	X be in Y	0.0	1
+X treat with Y	X correct by Y	0.01822841318904911	1
+X contribute to Y	X lead to Y	0.24972365814480235	1
+X characterize by Y	X manifest by Y	0.15100837416439358	1
+X control Y	Y cure with X	0.006738318517682825	1
+X require for Y	Y relieve by X	0.04331433416943242	1
+X contain Y	Y occur in X	0.11311032684323967	1
+X accompany by Y	X attend with Y	0.12141174971274259	1
+X order for Y	Y treat with X	0.02923513747882193	1
+X present as Y	Y be in X	0.0	1
+X be against Y	X use in Y	0.0	1
+X give Y	Y use in X	0.06122905527120196	1
+X develop from Y	X associate with Y	0.07507926232788255	1
+X be from Y	Y cause X	0.0	1
+X derive from Y	X produce by Y	0.08855804454991377	1
+X produce by Y	Y manufacture X	0.06875489913694349	1
+X have Y	X receive Y	0.06659958872813444	1
+X carry Y	Y spread by X	0.021664659181558438	1
+X give before Y	X start before Y	0.05382927277319733	1
+X be in Y	X alleviate Y	0.0	1
+X occur with Y	Y associate with X	0.24879446599009608	1
+X order for Y	X reduce Y	0.016246912859277884	1
+X define as Y	X refer to Y	0.09321008024723944	1
+X treat Y	Y treat by X	0.05366379957573638	1
+X characterize by Y	X include Y	0.04353274668248799	1
+X provide from Y	Y treat with X	0.012300162359735915	1
+X result from Y	Y cause X	0.27369569638312713	1
+X occur from Y	X cause by Y	0.2136508908574654	1
+X indicate for Y	X provide Y	0.04767690024969875	1
+X combine with Y	Y include X	0.06580422870578866	1
+X affect in Y	Y involve X	0.07393270445579422	1
+X observe in Y	X occur in Y	0.06880903727260783	1
+X enter Y	X reach Y	0.17386582442010826	1
+X release Y	X make Y	0.05298030890269716	1
+X mask Y	Y relieve by X	0.05423624527407243	1
+X attend with Y	X accompany by Y	0.12141174971274259	1
+X carry by Y	Y transmit X	0.057516091559009754	1
+X relieve Y	X prescribe for Y	0.05156454437163899	1
+X produce Y	X bring Y	0.11893202177234337	1
+X use for Y	Y relieve by X	0.03492060766816828	1
+X associate with Y	X occur in Y	0.176368505677602	1
+X prepare from Y	X base on Y	0.04218497814928742	1
+X confuse with Y	X distinguish from Y	0.07927838867197043	1
+X be in Y	Y present with X	0.0	1
+X decrease Y	X control Y	0.14111300948201638	1
+X control with Y	X relieve with Y	0.03961622425999095	1
+X prevent Y	X treat Y	0.07779345522935381	1
+X suggest Y	X result in Y	0.16671542254114619	1
+X give for Y	X be for Y	0.0	1
+X reduce Y	X suppress Y	0.1403779731637047	1
+X relieve with Y	Y control X	0.009195251589178161	1
+X need for Y	X be in Y	0.0	1
+X carry Y	Y find in X	0.0686199053816761	1
+X produce Y	X lead to Y	0.22046647136240458	1
+X occur in Y	X present with Y	0.09303771408613985	1
+X accompany Y	X follow Y	0.1408044274396125	1
+X succeed to Y	Y follow by X	0.05115714314957777	1
+X present with Y	Y indicate X	0.08241375895755121	1
+X decrease Y	Y control with X	0.025616590390836524	1
+X stimulate Y	X produce Y	0.11625077336434872	1
+X convert to Y	Y form from X	0.07434188041913904	1
+X metabolize to Y	X reduce to Y	0.0067217294277786095	1
+X convert by Y	X metabolize by Y	0.0	1
+X induce Y	X provide Y	0.05630501190275062	1
+X mask Y	X control Y	0.057599396123979185	1
+X consist of Y	X begin with Y	0.1007461706688891	1
+X complicate Y	Y complicate by X	0.13922071335440475	1
+X follow Y	X suggest Y	0.0917900367039574	1
+X control Y	X decrease Y	0.14111300948201644	1
+X relieve by Y	Y take for X	0.04077368101224551	1
+X afford Y	X offer Y	0.15983523371333336	1
+X recommend for Y	X indicate for Y	0.07941985785703196	1
+X indicate in Y	X indicate for Y	0.14517309932722994	1
+X control by Y	Y need for X	0.06705247825494542	1
+X be for Y	X recommend for Y	0.0	1
+X require Y	X treat by Y	0.09095310858711418	1
+X relieve by Y	Y prescribe for X	0.04165628249479925	1
+X use as Y	Y consist of X	0.061758817445188796	1
+X associate with Y	X result in Y	0.22113739097954455	1
+X associate with Y	X see with Y	0.02301054929707619	1
+X join with Y	X unite with Y	0.15495395783440902	1
+X give Y	Y associate with X	0.045302748023651966	1
+X relieve Y	Y relieve with X	0.021359905469438535	1
+X cause by Y	Y occur in X	0.09339405182189939	1
+X indicate for Y	X recommend for Y	0.07941985785703196	1
+X inject into Y	Y fertilize by X	0.0	1
+X order for Y	Y treat by X	0.022171518868120108	1
+X follow Y	X develop after Y	0.0612037274689351	1
+X alternate with Y	X give to Y	0.05225348287879064	1
+X refer to Y	X cause by Y	0.08531358422051437	1
+X correct by Y	Y correct X	0.07004016550704112	1
+X mask Y	Y control by X	0.050761211389029344	1
+X require for Y	X need for Y	0.2047705960221527	1
+X cause Y	X develop with Y	0.0886885731552277	1
+X make from Y	X compose of Y	0.07280392044794125	1
+X spread through Y	X transmit by Y	0.05260505087747873	1
+X isolate from Y	X derive from Y	0.07135407008910312	1
+X give for Y	X prescribe for Y	0.0739154516109284	1
+X associate with Y	Y associate with X	0.0	1
+X confound with Y	X confuse with Y	0.07803034200309238	1
+X affect Y	X develop in Y	0.13445590830311316	1
+X manage with Y	Y mask X	0.040045727559156585	1
+X predispose to Y	X lead to Y	0.15175338230103763	1
+X transmit Y	Y transmit by X	0.11757354873313285	1
+X transmit by Y	X find in Y	0.019519713155606105	1
+X occur with Y	Y cause X	0.22407659025634044	1
+X infect with Y	X have Y	0.039168902852333216	1
+X indicate for Y	Y achieve with X	0.041324875943155766	1
+X associate with Y	Y accompany with X	0.027824850826132407	1
+X use for Y	X administer for Y	0.040971159695226786	1
+X give as Y	X use as Y	0.08625507272620649	1
+X relate to Y	Y result in X	0.1474243042179685	1
+X develop with Y	Y accompany X	0.0849429471735474	1
+X relieve Y	Y treat with X	0.03819550945521529	1
+X be in Y	Y present as X	0.0	1
+X provide Y	X recommend for Y	0.0449926688906678	1
+X use in Y	X give to Y	0.0757476447789304	1
+X enter Y	Y penetrate by X	0.02061319692649372	1
+X use Y	X have Y	0.05267833893322698	1
+X control by Y	X overcome by Y	0.06525501189140451	1
+X produce Y	X find Y	0.07886836334159723	1
+X offer Y	X provide Y	0.24604774268115373	1
+X afford Y	X prescribe for Y	0.03376447516034837	1
+X use for Y	X order for Y	0.0511509616164405	1
+X use for Y	Y correct with X	0.01459793853285896	1
+X treat with Y	Y provide from X	0.012300162359735915	1
+X convert by Y	Y convert X	0.047017204156423034	1
+X present with Y	Y associate with X	0.15019602504887092	1
+X find in Y	X appear in Y	0.09830116292099549	1
+X afford by Y	Y offer X	0.027629562628407472	1
+X follow by Y	X complicate by Y	0.039585214022769266	1
+X produce Y	X precede by Y	0.023822350186845483	1
+X control Y	X be in Y	0.0	1
+X begin with Y	X present with Y	0.0989073072564776	1
+X require Y	X correct by Y	0.020940073370711958	1
+X carry by Y	Y infect with X	0.03873637376949167	1
+X correct with Y	X correct by Y	0.055135099160776156	1
+X transmit by Y	X spread by Y	0.11793238786957043	1
+X lead to Y	X present as Y	0.09983869701280007	1
+X overcome by Y	X control by Y	0.06525501189140451	1
+X cause Y	X trigger Y	0.12945896417028246	1
+X achieve with Y	Y prescribe for X	0.04081893960871095	1
+X cause Y	Y mean X	0.1389610360542651	1
+X contain Y	Y find in X	0.036859058904714415	1
+X unite with Y	X encounter Y	0.0681372353057945	1
+X occur in Y	X suggest Y	0.10380406125442168	1
+X cause by Y	X define as Y	0.03379374876299384	1
+X contract Y	X develop Y	0.07378923709755542	1
+X treat with Y	X cure with Y	0.01695650799883001	1
+X achieve with Y	Y give X	0.018649256313373334	1
+X destroy Y	X attack Y	0.15682044383613133	1
+X produce in Y	X produce by Y	0.14597677543897605	1
+X prescribe for Y	Y relieve with X	0.010163806376212255	1
+X give to Y	Y take X	0.06980670611512506	1
+X be in Y	Y relieve by X	0.0	1
+X alleviate Y	Y relieve by X	0.017684421854327042	1
+X affect by Y	X treat with Y	0.03430250105042287	1
+X be in Y	X develop in Y	0.0	1
+X complicate Y	Y begin as X	0.09646930184845594	1
+X reduce Y	X give for Y	0.07521779704432736	1
+X treat by Y	X relieve by Y	0.035288145339891656	1
+X give Y	X treat with Y	0.048957699504367055	1
+X come with Y	X associate with Y	0.04627203631313725	1
+X suggest Y	X see in Y	0.05716156034708741	1
+X develop Y	Y occur in X	0.07409069535964101	1
+X relieve Y	X need for Y	0.039731500827312465	1
+X suggest Y	Y follow X	0.09179003670395736	1
+X correct Y	Y relieve by X	0.033472829887729566	1
+X accompany Y	Y accompany X	0.0	1
+X contain Y	X compose of Y	0.0762924707529043	1
+X involve Y	X associate with Y	0.1609937370382024	1
+X promote Y	X stimulate Y	0.2632005189965795	1
+X relieve Y	X reduce Y	0.1336250363198756	1
+X associate with Y	X develop Y	0.11804032752518133	1
+X occur in Y	Y cause X	0.1817751293491882	1
+X involve Y	X occur in Y	0.14441996862110804	1
+X complicate Y	X result from Y	0.21331947922325542	1
+X afford Y	X provide Y	0.16108213931920792	1
+X cure Y	X control Y	0.058334983762386695	1
+X reduce to Y	X metabolize to Y	0.006721729427778611	1
+X break Y	X convert Y	0.11167613159644829	1
+X fertilize Y	X penetrate Y	0.059426710131555795	1
+X follow Y	Y associate with X	0.10083202081886121	1
+X relieve Y	X help Y	0.11361426470001147	1
+X treat Y	Y control with X	0.01712888012888421	1
+X kill Y	Y affect by X	0.014620273998789303	1
+X improve Y	Y relieve by X	0.02045668709122318	1
+X include Y	Y use for X	0.07269129414680783	1
+X eliminate Y	Y treat by X	0.03458633619915254	1
+X obtain with Y	Y give X	0.031199967682314186	1
+X produce Y	X induce Y	0.2067940436435173	1
+X occur with Y	Y follow X	0.11048298814447666	1
+X treat with Y	Y prescribe for X	0.02155269198453605	1
+X relieve by Y	Y need for X	0.05275451214933202	1
+X produce Y	X introduce Y	0.08826949604441378	1
+X decrease Y	Y relieve by X	0.03291630679808524	1
+X present with Y	Y see in X	0.05832942319941044	1
+X result from Y	Y associate with X	0.25102811085219273	1
+X use for Y	Y manage with X	0.05094783360850538	1
+X relate to Y	Y produce X	0.06402192715629758	1
+X enter Y	X release into Y	0.01729432538219216	1
+X make of Y	X make from Y	0.11366558471440497	1
+X prescribe for Y	X give for Y	0.07391545161092844	1
+X be against Y	Y treat by X	0.0	1
+X relieve Y	X provide from Y	0.05628443693894899	1
+X relieve by Y	X relieve with Y	0.056942991008690276	1
+X manage with Y	X treat by Y	0.056808205322745366	1
+X cause Y	Y characterize by X	0.0753381515788629	1
+X make from Y	X derive from Y	0.07186386657410176	1
+X result in Y	X produce Y	0.22893707943326835	1
+X eradicate Y	X use against Y	0.04207382487858782	1
+X be for Y	X provide Y	0.0	1
+X mistake for Y	Y confound with X	0.06214234633808944	1
+X administer for Y	X be for Y	0.0	1
+X kill by Y	Y be against X	0.0	1
+X associate with Y	X give to Y	0.10027581357068426	1
+X control with Y	Y cure X	0.014575019501507445	1
+X give Y	Y obtain with X	0.03119996768231418	1
+X occur after Y	Y result in X	0.20646930437533415	1
+X help Y	X use for Y	0.06289115334795721	1
+X induce by Y	Y produce X	0.10975159233193751	1
+X occur after Y	X result from Y	0.25702686731748564	1
+X mask Y	X help Y	0.03738793574754307	1
+X develop from Y	Y produce X	0.0767056918366919	1
+X cause by Y	X result from Y	0.28135398071235174	1
+X develop from Y	Y result in X	0.07288362112454809	1
+X progress to Y	X develop into Y	0.08920924135850399	1
+X occur during Y	X occur in Y	0.14116398154186047	1
+X give for Y	X relieve Y	0.06194330226168188	1
+X occur in Y	Y produce X	0.14982506665140044	1
+X prepare from Y	X make from Y	0.07728017763917243	1
+X join with Y	Y unite with X	0.15495395783440902	1
+X need for Y	X order for Y	0.08478464245932175	1
+X be in Y	X administer to Y	0.0	1
+X occur after Y	Y lead to X	0.1492619782960691	1
+X respond to Y	Y reduce X	0.06836293885828074	1
+X cure Y	Y cure with X	0.03237812019078338	1
+X be in Y	Y relieve with X	0.0	1
+X decrease Y	X use for Y	0.046646717046062276	1
+X develop after Y	Y follow by X	0.0848616866685781	1
+X control Y	X reduce Y	0.13756178696504934	1
+X give Y	X recommend for Y	0.029383901394190188	1
+X provide Y	Y obtain with X	0.041339322052556075	1
+X carry Y	Y occur in X	0.061862456404921794	1
+X suggest Y	Y manifest by X	0.048486254640443024	1
+X unite with Y	Y encounter X	0.06813723530579452	1
+X give Y	Y cause by X	0.04035146878758375	1
+X eliminate Y	Y cure by X	0.0214136002454951	1
+X help Y	Y relieve with X	0.013026006559606583	1
+X confuse with Y	X differentiate from Y	0.061122216958306406	1
+X relieve by Y	Y be in X	0.0	1
+X provide Y	X be for Y	0.0	1
+X produce by Y	Y cause X	0.10316328804902328	1
+X help Y	Y manage with X	0.039911242161698834	1
+X use for Y	X give with Y	0.07419717807950792	1
+X cause by Y	X accompany by Y	0.09403293117382608	1
+X kill Y	X reduce Y	0.03757115666252236	1
+X give for Y	X reduce Y	0.07521779704432743	1
+X associate with Y	Y attribute to X	0.05938828488036176	1
+X control with Y	Y kill X	0.005992878856424157	1
+X penetrate Y	Y fertilize by X	0.0	1
+X affect Y	X infect Y	0.09814834927880783	1
+X give to Y	X follow by Y	0.08566092720935961	1
+X manage with Y	Y reduce X	0.017672641010969353	1
+X license for Y	X use for Y	0.020434790419650403	1
+X treat with Y	X treat by Y	0.11238496927791979	1
+X obtain from Y	X produce by Y	0.06807866882866088	1
+X bring Y	X be for Y	0.0	1
+X cure with Y	Y cure X	0.03237812019078338	1
+X relieve Y	Y relieve by X	0.04398414050677336	1
+X metabolize in Y	X metabolize by Y	0.17430431092660176	1
+X inject into Y	X enter Y	0.039879043413657146	1
+X require for Y	X recommend for Y	0.10062758146225292	1
+X cause Y	X start with Y	0.048095869729788195	1
+X help Y	X mask Y	0.03738793574754305	1
+X take for Y	X prescribe for Y	0.06824559141562794	1
+X give for Y	X need for Y	0.10602300329617252	1
+X manifest by Y	X characterize by Y	0.15100837416439356	1
+X complicate Y	X precede by Y	0.0439683246289119	1
+X characterize by Y	X be in Y	0.0	1
+X result from Y	Y characterize by X	0.13642740540215662	1
+X turn into Y	X develop into Y	0.1392714110858391	1
+X treat by Y	X correct with Y	0.013518391450761679	1
+X suggest Y	X associate with Y	0.13523758619256804	1
+X manifest by Y	Y see in X	0.04184200415399569	1
+X obtain from Y	X isolate from Y	0.08779417108590372	1
+X help Y	X prescribe for Y	0.05374139587235231	1
+X characterize by Y	X start with Y	0.054246758373065876	1
+X occur in Y	X observe in Y	0.06880903727260779	1
+X present with Y	Y cause by X	0.09820379960732108	1
+X obtain with Y	X achieve with Y	0.07743246237444969	1
+X introduce Y	X make Y	0.08512894043015408	1
+X accompany Y	X cause by Y	0.10080105669663211	1
+X find in Y	Y characterize by X	0.03037319070298877	1
+X produce by Y	X isolate from Y	0.08887973420490712	1
+X prescribe for Y	Y relieve by X	0.04165628249479925	1
+X suggest Y	Y occur in X	0.10380406125442171	1
+X base on Y	X make from Y	0.06874596419758036	1
+X result in Y	X present as Y	0.10212129923377568	1
+X follow by Y	X associate with Y	0.09973600596533996	1
+X include Y	Y produce by X	0.05656854494727507	1
+X introduce Y	X produce Y	0.08826949604441368	1
+X involve Y	Y associate with X	0.1609937370382024	1
+X use in Y	X administer for Y	0.024337372305557162	1
+X occur with Y	X associate with Y	0.24879446599009608	1
+X begin with Y	Y indicate X	0.09914688410699492	1
+X occur in Y	Y associate with X	0.17636850567760198	1
+X recommend for Y	Y achieve with X	0.042634743078198784	1
+X alleviate Y	X prescribe for Y	0.07131884519127324	1
+X present as Y	X present with Y	0.16842426683685355	1
+X present with Y	X begin with Y	0.09890730725647763	1
+X encounter Y	Y join with X	0.09238084386267977	1
+X provide from Y	Y control by X	0.059999306578366496	1
+X secrete by Y	Y secrete X	0.0487858118881418	1
+X see in Y	Y associate with X	0.029726220524253475	1
+X control Y	Y relieve with X	0.009195251589178161	1
+X cause Y	Y occur in X	0.1817751293491882	1
+X protect from Y	X protect against Y	0.2681726295297261	1
+X reduce Y	X decrease Y	0.3572715911885022	1
+X eradicate Y	X be against Y	0.0	1
+X cause Y	X lead to Y	0.32458404514137984	1
+X mean Y	Y associate with X	0.09439390450050777	1
+X lead to Y	X turn into Y	0.10946176113088776	1
+X accompany by Y	X mean Y	0.04981418527703228	1
+X recommend for Y	Y provide by X	0.06975612276172123	1
+X terminate in Y	Y follow X	0.05912937575487232	1
+X spread by Y	Y carry X	0.021664659181558427	1
+X transmit Y	X carry Y	0.07832790420234965	1
+X be for Y	X require for Y	0.0	1
+X suffer from Y	X attack with Y	0.06629005534258875	1
+X be in Y	X require for Y	0.0	1
+X use in Y	Y take X	0.0394859688385463	1
+X destroy Y	Y affect by X	0.05253786536142713	1
+X need for Y	X use for Y	0.15100915150737051	1
+X accompany by Y	Y follow by X	0.10047518332126168	1
+X control by Y	Y eradicate X	0.03851850464470144	1
+X provide by Y	Y offer X	0.04079062743557444	1
+X treat by Y	Y prescribe for X	0.04113738558376531	1
+X prevent Y	Y respond to X	0.06319140963822875	1
+X include Y	Y refer to X	0.1051897151662562	1
+X cause by Y	Y result in X	0.21162977684652673	1
+X have Y	Y find in X	0.07068998153221609	1
+X control with Y	X treat by Y	0.032657281249349565	1
+X lead to Y	X produce Y	0.22046647136240466	1
+X give with Y	X use for Y	0.07419717807950796	1
+X provide from Y	X control Y	0.05066417842577558	1
+X characterize by Y	X present with Y	0.09496761560447521	1
+X lead to Y	Y develop from X	0.06908136191222652	1
+X control Y	X cure Y	0.05833498376238669	1
+X increase Y	X produce Y	0.18305434186052072	1
+X develop Y	X suffer from Y	0.13713461413784134	1
+X accompany Y	Y mean X	0.09786049432432994	1
+X find in Y	Y infect with X	0.030778559798771164	1
+X accompany by Y	X result in Y	0.09011097932267957	1
+X follow by Y	X alternate with Y	0.07903123028184354	1
+X present with Y	X cause Y	0.14694757633576072	1
+X use for Y	X provide from Y	0.04324254902577522	1
+X prepare from Y	X compose of Y	0.05955558276995691	1
+X confound with Y	X mistake for Y	0.062142346338089446	1
+X control by Y	X prevent by Y	0.082232621465208	1
+X relieve by Y	X treat with Y	0.03434121496751677	1
+X treat with Y	Y eradicate X	0.022970354061352078	1
+X cause Y	X suggest Y	0.1409379188224812	1
+X control Y	X help Y	0.07315114278728078	1
+X bring Y	X cause Y	0.10380191865593898	1
+X cause by Y	Y occur with X	0.22257272989260563	1
+X lead to Y	X progress to Y	0.1210467122393826	1
+X affect Y	X be in Y	0.0	1
+X produce Y	X manifest as Y	0.04709583580396362	1
+X have Y	X get Y	0.12065509345391195	1
+X recommend for Y	Y treat with X	0.03683803035426665	1
+X administer to Y	X give to Y	0.038538364215892934	1
+X find in Y	X see in Y	0.15705059199348087	1
+X result from Y	X be in Y	0.0	1
+X find in Y	Y associate with X	0.04304708944932541	1
+X develop into Y	Y associate with X	0.06616183092459843	1
+X control with Y	X treat with Y	0.03372359813887724	1
+X give for Y	X require for Y	0.11460733291727264	1
+X inject into Y	X get into Y	0.08005840600131497	1
+X confound with Y	X resemble Y	0.029323903865686684	1
+X control by Y	Y alleviate X	0.03488923517420156	1
+X complicate by Y	Y complicate X	0.13922071335440475	1
+X prevent by Y	X control by Y	0.082232621465208	1
+X prescribe for Y	X order for Y	0.09180633307772833	1
+X control with Y	Y prescribe for X	0.03356044955354845	1
+X give for Y	X take for Y	0.12394074343608562	1
+X use for Y	Y provide by X	0.05105435304889277	1
+X occur in Y	X be during Y	0.0	1
+X occur after Y	X associate with Y	0.1543777621200643	1
+X treat by Y	Y order for X	0.022171518868120108	1
+X suggest Y	Y present as X	0.08211261769447076	1
+X require for Y	X use for Y	0.1510943138003583	1
+X carry Y	X contain Y	0.09713070873050542	1
+X cause by Y	X mean Y	0.08136023932517505	1
+X confuse with Y	Y distinguish from X	0.07927838867197043	1
+X order for Y	Y control with X	0.02757312021068204	1
+X have Y	X use for Y	0.08979634427362024	1
+X associate with Y	Y come with X	0.04627203631313725	1
+X achieve with Y	X obtain with Y	0.0774324623744497	1
+X relieve by Y	X correct by Y	0.06120636333945998	1
+X imply Y	X mean Y	0.22830269199615422	1
+X wipe Y	X be against Y	0.0	1
+X lead to Y	Y prevent by X	0.055799065527394415	1
+X lead to Y	Y relate to X	0.1490105755578035	1
+X provide from Y	Y control with X	0.029721721055450637	1
+X develop into Y	X suggest Y	0.06608235174313042	1
+X manifest by Y	X result in Y	0.09249898621848589	1
+X use for Y	X help Y	0.0628911533479572	1
+X find in Y	Y contain X	0.03685905890471441	1
+X result from Y	Y complicate by X	0.09156957275948117	1
+X use Y	Y use for X	0.14595543762021784	1
+X use for Y	X give to Y	0.0637812828128625	1
+X use in Y	X recommend for Y	0.06242367249397713	1
+X relieve Y	Y correct by X	0.008779389648558655	1
+X prescribe for Y	Y obtain with X	0.05526464092104592	1
+X prescribe for Y	X administer for Y	0.09997330265486534	1
+X cure with Y	X treat with Y	0.016956507998830014	1
+X occur with Y	Y occur in X	0.1886305918602255	1
+X see in Y	X cause by Y	0.028500017096932003	1
+X occur from Y	X associate with Y	0.1399889723671292	1
+X follow by Y	X cause Y	0.1075738656593752	1
+X treat by Y	X cure with Y	0.012290562305829061	1
+X be in Y	X need for Y	0.0	1
+X administer for Y	X use for Y	0.04097115969522677	1
+X afford Y	X be for Y	0.0	1
+X use for Y	Y afford by X	0.03687025393323503	1
+X refer to Y	Y include X	0.1051897151662563	1
+X alleviate Y	X give for Y	0.054774067334697175	1
+X order for Y	X relieve Y	0.0355052733425849	1
+X give Y	X expose to Y	0.04901913397834535	1
+X find Y	X discover Y	0.12492430609751584	1
+X use as Y	X give as Y	0.08625507272620647	1
+X contain Y	X provide Y	0.10971484257469159	1
+X give Y	X use for Y	0.06039038805880958	1
+X associate with Y	X accompany with Y	0.027824850826132407	1
+X prevent Y	Y correct by X	0.016902585629529423	1
+X respond to Y	Y help X	0.05387495464250594	1
+X suggest Y	Y cause by X	0.10261269918154767	1
+X cause Y	Y develop after X	0.06015036238833543	1
+X occur during Y	X be in Y	0.0	1
+X control Y	Y control by X	0.09927400691366459	1
+X use for Y	X be against Y	0.0	1
+X respond to Y	Y relieve X	0.03703220379497134	1
+X enter Y	X fertilize Y	0.017907136165030854	1
+X control by Y	X manage with Y	0.06292054019203892	1
+X use in Y	Y be with X	0.0	1
+X reduce Y	Y control with X	0.020124399584914198	1
+X produce Y	Y obtain with X	0.024595769787896446	1
+X hydrolyze Y	X digest Y	0.18646159618648755	1
+X correct by Y	Y prevent X	0.016902585629529423	1
+X obtain from Y	Y provide X	0.04041481222146808	1
+X infect Y	X affect Y	0.09814834927880783	1
+X reserve for Y	Y treat by X	0.043559910587942105	1
+X take for Y	X relieve Y	0.061043447684479155	1
+X occur in Y	Y precede by X	0.0345926626664409	1
+X be for Y	X license for Y	0.0	1
+X attack Y	Y affect by X	0.021147219438763094	1
+X order for Y	X be for Y	0.0	1
+X convert to Y	X metabolize to Y	0.025682167508897655	1
+X result from Y	X occur from Y	0.28766509331416956	1
+X die of Y	X have Y	0.06987766585793165	1
+X accompany Y	X accompany by Y	0.09839626322101608	1
+X control with Y	Y control X	0.05758587368541601	1
+X administer for Y	Y relieve by X	0.02359255421800066	1
+X lead to Y	Y cause by X	0.1685719988863581	1
+X characterize by Y	Y indicate X	0.08869522366020836	1
+X relate to Y	X suggest Y	0.12793185756238643	1
+X develop in Y	X occur in Y	0.21026990760048975	1
+X result from Y	X cause by Y	0.28135398071235174	1
+X use for Y	X alleviate Y	0.029424425359861974	1
+X give to Y	X alternate with Y	0.05225348287879064	1
+X precede by Y	Y occur in X	0.03459266266644091	1
+X see with Y	X associate with Y	0.023010549297076185	1
+X refer to Y	X involve Y	0.19422163252320973	1
+X create Y	X produce Y	0.1292500941438502	1
+X present Y	Y find in X	0.07540503046285241	1
+X increase Y	X associate with Y	0.12264520145504709	1
+X require for Y	Y treat with X	0.04790688217306178	1
+X be for Y	X administer for Y	0.0	1
+X know as Y	X include Y	0.012484347655541411	1
+X contain Y	Y obtain from X	0.04484481109497071	1
+X prescribe for Y	X alleviate Y	0.07131884519127323	1
+X see in Y	X associate with Y	0.029726220524253475	1
+X break Y	X hydrolyze Y	0.07619616772324282	1
+X occur in Y	X associate with Y	0.17636850567760198	1
+X lead to Y	X complicate by Y	0.06029760739459735	1
+X develop Y	X transmit Y	0.06322277983220026	1
+X accompany by Y	Y occur with X	0.09204748769992363	1
+X use during Y	X give during Y	0.16015575375046948	1
+X invent Y	X discover Y	0.13157274801349084	1
+X decrease Y	X relieve Y	0.12074209610882385	1
+X transmit Y	Y find in X	0.03857850284875834	1
+X cure with Y	X control by Y	0.026352167819685475	1
+X treat with Y	Y reduce X	0.052466271185268434	1
+X receive Y	Y be in X	0.0	1
+X relieve with Y	X manage with Y	0.04003241921433488	1
+X develop Y	Y be in X	0.0	1
+X respond to Y	X relieve with Y	0.016900249533847573	1
+X provide from Y	X give for Y	0.04856192097263607	1
+X fertilize by Y	X penetrate by Y	0.01106426526680726	1
+X appear in Y	X find in Y	0.09830116292099543	1
+X fertilize Y	X inject into Y	0.0786290628499935	1
+X kill Y	X be for Y	0.0	1
+X treat by Y	X control by Y	0.05299342823918197	1
+X respond to Y	Y be against X	0.0	1
+X precede Y	Y complicate X	0.12266667436380302	1
+X cause Y	X precipitate Y	0.1429159031860527	1
+X characterize by Y	X mean Y	0.0429266768853749	1
+X produce Y	X contribute to Y	0.1280535908825317	1
+X indicate Y	Y occur with X	0.20365781622584414	1
+X lead to Y	Y result from X	0.31729368994973606	1
+X start with Y	Y suggest X	0.0777258807862988	1
+X associate with Y	X involve Y	0.16099373703820247	1
+X control with Y	Y indicate for X	0.03127474009687111	1
+X digest Y	X break Y	0.07903913448390551	1
+X be against Y	X wipe Y	0.0	1
+X use during Y	X use in Y	0.07079116878655412	1
+X accompany Y	X cause Y	0.14075358982106612	1
+X be in Y	X describe as Y	0.0	1
+X precipitate Y	X lead to Y	0.14524986366584197	1
+X treat Y	Y respond to X	0.058843101453899795	1
+X lead to Y	Y occur with X	0.2328457622726429	1
+X require for Y	X order for Y	0.05593143915993238	1
+X use for Y	Y respond to X	0.08538985711737627	1
+X encounter Y	Y meet X	0.10617898685854185	1
+X license for Y	X use in Y	0.007689407840858359	1
+X present as Y	X associate with Y	0.11003672213348094	1
+X mean Y	Y cause X	0.1389610360542652	1
+X control by Y	Y prevent X	0.030953550797290653	1
+X associate with Y	Y give X	0.04530274802365203	1
+X differ from Y	Y distinguish from X	0.13830623364660313	1
+X require for Y	X administer for Y	0.040881471181154705	1
+X need for Y	X administer for Y	0.0728409849334067	1
+X develop for Y	X recommend for Y	0.09546185686994077	1
+X characterize by Y	X occur in Y	0.04957506588305658	1
+X transmit Y	Y be in X	0.0	1
+X give for Y	Y relieve with X	0.018977171528282877	1
+X infect with Y	Y transmit by X	0.04580682132907757	1
+X associate with Y	Y begin as X	0.06676258950758232	1
+X treat with Y	Y need for X	0.031742031570863624	1
+X use for Y	X recommend for Y	0.08422452944516641	1
+X treat with Y	Y mask X	0.0251788744099062	1
+X die of Y	Y kill X	0.023909216562197386	1
+X produce by Y	X secrete by Y	0.07286455614071301	1
+X kill Y	Y control with X	0.005992878856424159	1
+X unite with Y	Y join with X	0.15495395783440902	1
+X precipitate Y	X trigger Y	0.20276633654603277	1
+X prescribe for Y	Y respond to X	0.027274861857043305	1
+X use for Y	X license for Y	0.020434790419650403	1
+X occur after Y	Y follow by X	0.1405558081368934	1
+X produce Y	Y occur from X	0.08798136637339296	1
+X induce Y	X cause Y	0.29012697189120373	1
+X present as Y	Y follow X	0.05897962605324663	1
+X transmit Y	X have Y	0.07365797842750335	1
+X involve Y	X cause by Y	0.15067731221989702	1
+X eliminate Y	X kill Y	0.03258040421996111	1
+X precede Y	Y follow X	0.13530933307094303	1
+X encounter Y	X combine with Y	0.05008376344167355	1
+X recommend for Y	X use in Y	0.06242367249397714	1
+X prevent by Y	X treat with Y	0.054229816527063324	1
+X contain Y	Y use in X	0.05121645810952995	1
+X have Y	X carry Y	0.08260009128492585	1
+X manage with Y	X treat with Y	0.062170312927565384	1
+X eradicate Y	Y control by X	0.03851850464470144	1
+X make Y	Y introduce by X	0.021721854601384562	1
+X form from Y	Y convert to X	0.07434188041913906	1
+X treat with Y	Y treat X	0.10760583721873965	1
+X meet Y	Y meet X	0.0	1
+X correct with Y	Y correct X	0.055815754682179954	1
+X differ from Y	X distinguish from Y	0.13830623364660313	1
+X give to Y	X characterize by Y	0.05808332917862612	1
+X associate with Y	Y involve X	0.16099373703820247	1
+X occur with Y	Y follow by X	0.15139867851536876	1
+X produce Y	X ejaculate Y	0.00749763081091709	1
+X stimulate Y	X promote Y	0.2632005189965795	1
+X treat Y	X control Y	0.07719595123136089	1
+X cause by Y	Y manifest by X	0.07641496167585501	1
+X need for Y	Y manage with X	0.06261899090548856	1
+X be against Y	X eradicate Y	0.0	1
+X be during Y	X occur in Y	0.0	1
+X find Y	X invent Y	0.08228463687899021	1
+X need for Y	Y relieve by X	0.05275451214933201	1
+X characterize by Y	X present as Y	0.10686878738384192	1
+X attribute to Y	X follow Y	0.0865754663761435	1
+X administer for Y	X prescribe for Y	0.09997330265486533	1
+X give for Y	X use in Y	0.07644173739983072	1
+X be in Y	X recommend for Y	0.0	1
+X offer Y	Y afford by X	0.02762956262840747	1
+X lead to Y	X result in Y	0.4423316385068384	1
+X suggest Y	X result from Y	0.19243395611594316	1
+X accompany by Y	X cause by Y	0.09403293117382605	1
+X cause Y	X bring Y	0.10380191865593896	1
+X produce Y	Y occur after X	0.07415568345980396	1
+X be in Y	Y affect by X	0.0	1
+X introduce by Y	Y make X	0.02172185460138457	1
+X cure by Y	Y be in X	0.0	1
+X precede by Y	X cause Y	0.028235373770073374	1
+X manage with Y	X relieve by Y	0.047841403370689546	1
+X involve Y	Y affect by X	0.08515517585719212	1
+X be for Y	X prescribe for Y	0.0	1
+X die from Y	Y kill X	0.011376543468668385	1
+X associate with Y	X indicate Y	0.14788598884525203	1
+X be in Y	X find in Y	0.0	1
+X convert Y	X hydrolyze Y	0.09330819318703407	1
+X prevent by Y	Y prevent X	0.10743850869247117	1
+X help Y	X control Y	0.07315114278728083	1
+X eliminate Y	Y treat with X	0.03553558325504803	1
+X use in Y	X use for Y	0.1897696568989568	1
+X produce Y	X create Y	0.12925009414385008	1
+X produce Y	Y occur in X	0.14982506665140036	1
+X treat by Y	Y reserve for X	0.0435599105879421	1
+X find in Y	Y include X	0.04053288128440578	1
+X present with Y	X produce Y	0.116192062387844	1
+X produce Y	Y isolate from X	0.06069538961845171	1
+X give for Y	Y relieve by X	0.04052982985426894	1
+X administer for Y	X help Y	0.02002807675816059	1
+X result from Y	Y lead to X	0.31729368994973656	1
+X afford Y	Y achieve with X	0.033042470819176155	1
+X kill Y	Y kill by X	0.07100414265431647	1
+X manifest by Y	X cause Y	0.054039752251812886	1
+X be for Y	X afford Y	0.0	1
+X affect by Y	X respond to Y	0.08665658932753952	1
+X result from Y	X indicate Y	0.2403868323209925	1
+X lead to Y	Y suggest X	0.18812000596961195	1
+X see in Y	X suggest Y	0.05716156034708742	1
+X wipe Y	Y control with X	0.025001940268072897	1
+X cause Y	X contribute to Y	0.17072410377170608	1
+X occur in Y	Y cause by X	0.09339405182189935	1
+X control with Y	X cure with Y	0.01879132876914204	1
+X find in Y	X be in Y	0.0	1
+X provide Y	Y provide by X	0.06270365411374383	1
+X reduce Y	X alleviate Y	0.10219820222549048	1
+X follow Y	X occur after Y	0.11274889308521797	1
+X substitute for Y	Y substitute for X	0.0	1
+X offer Y	X be for Y	0.0	1
+X form from Y	Y convert into X	0.0864896705104215	1
+X characterize by Y	Y cause by X	0.10887311672428145	1
+X consist of Y	X compose of Y	0.11592589091287706	1
+X require Y	Y cure X	0.0324753975592061	1
+X be with Y	X begin with Y	0.0	1
+X wipe Y	X prevent Y	0.03933988914077707	1
+X relieve with Y	Y be in X	0.0	1
+X associate with Y	X present with Y	0.15019602504887095	1
+X treat with Y	Y give to X	0.06620909499493305	1
+X release Y	X produce Y	0.12373673361385186	1
+X treat by Y	X require Y	0.09095310858711418	1
+X distinguish from Y	Y distinguish from X	0.0	1
+X suggest Y	Y involve X	0.14310671440651057	1
+X cause Y	X result from Y	0.2736956963831271	1
+X use in Y	Y require X	0.07573556634767696	1
+X encounter Y	X unite with Y	0.06813723530579449	1
+X die from Y	X die of Y	0.3567442239835075	1
+X use as Y	Y derive from X	0.06955294472488496	1
+X obtain from Y	Y contain X	0.04484481109497071	1
+X give Y	Y afford by X	0.023629371291141302	1
+X give Y	X afford Y	0.12513828985081	1
+X recommend for Y	X give Y	0.029383901394190195	1
+X control with Y	Y need for X	0.05767020409070689	1
+X present as Y	X lead to Y	0.09983869701280006	1
+X begin with Y	Y cause by X	0.08839927217211327	1
+X follow by Y	Y occur after X	0.1405558081368934	1
+X come with Y	Y associate with X	0.04627203631313725	1
+X indicate for Y	Y control by X	0.05271142904859379	1
+X fertilize by Y	Y inject into X	0.0	1
+X cure by Y	Y eliminate X	0.0214136002454951	1
+X associate with Y	X accompany Y	0.12995807862723605	1
+X promote Y	X produce Y	0.1114795987996282	1
+X accompany by Y	X follow by Y	0.1004751833212617	1
+X characterize by Y	Y relate to X	0.08203153978833204	1
+X bring Y	X produce Y	0.11893202177234329	1
+X have Y	X contain Y	0.04563253868002533	1
+X offer Y	X give Y	0.13296143484243936	1
+X need for Y	Y require X	0.08788073737396296	1
+X respond to Y	Y give for X	0.05715597780009486	1
+X inactivate by Y	Y inactivate X	0.0	1
+X develop into Y	X turn to Y	0.05045839023492258	1
+X follow Y	X accompany by Y	0.0490397283388298	1
+X follow Y	Y terminate in X	0.05912937575487232	1
+X affect Y	X transmit to Y	0.04295139917770024	1
+X associate with Y	Y occur after X	0.1543777621200643	1
+X associate with Y	X contribute to Y	0.13182138128699722	1
+X treat by Y	X cure by Y	0.06194786138148665	1
+X cause by Y	Y develop X	0.05651000421402846	1
+X begin with Y	X consist of Y	0.10074617066888913	1
+X require Y	Y use in X	0.07573556634767695	1
+X suffer from Y	X develop Y	0.13713461413784134	1
+X give Y	X provide Y	0.13973196442489905	1
+X be in Y	X attribute to Y	0.0	1
+X help Y	X be in Y	0.0	1
+X reduce Y	X be in Y	0.0	1
+X prevent Y	Y affect by X	0.0697692945633574	1
+X administer for Y	X use in Y	0.024337372305557155	1
+X characterize by Y	X result in Y	0.11294826375078704	1
+X use for Y	X administer to Y	0.03829636495187801	1
+X occur with Y	Y indicate X	0.20365781622584422	1
+X afford by Y	Y use for X	0.03687025393323503	1
+X treat with Y	X affect by Y	0.034302501050422866	1
+X manifest by Y	Y suggest X	0.04848625464044303	1
+X occur in Y	Y affect with X	0.025512559525656866	1
+X manage with Y	Y be in X	0.0	1
+X follow Y	Y accompany by X	0.0490397283388298	1
+X respond to Y	Y need for X	0.0836028253169941	1
+X suggest Y	X follow Y	0.09179003670395736	1
+X observe in Y	X be in Y	0.0	1
+X correct Y	Y correct by X	0.07004016550704112	1
+X order for Y	X administer for Y	0.07591371859306154	1
+X occur in Y	Y show X	0.08933941928023721	1
+X cause Y	X increase Y	0.23614047044036063	1
+X relieve Y	X give for Y	0.06194330226168188	1
+X use against Y	X eradicate Y	0.04207382487858782	1
+X mistake for Y	X distinguish from Y	0.05220514331719402	1
+X fertilize by Y	Y enter X	0.0012243468502678328	1
+X affect by Y	Y eliminate X	0.0986692623573824	1
+X obtain with Y	Y be for X	0.0	1
+X associate with Y	Y develop with X	0.1135197474952039	1
+X result in Y	Y follow X	0.10255493808593033	1
+X result from Y	X develop from Y	0.10945010958052269	1
+X accompany Y	Y produce X	0.11011931894322784	1
+X complicate Y	Y accompany by X	0.057638397251869485	1
+X see in Y	X be in Y	0.0	1
+X transmit Y	Y transmit through X	0.08247204002592455	1
+X develop into Y	X turn into Y	0.13927141108583918	1
+X give to Y	Y treat with X	0.0662090949949331	1
+X control by Y	X relieve with Y	0.02076270661885085	1
+X provide by Y	Y be for X	0.0	1
+X follow Y	Y present as X	0.05897962605324665	1
+X indicate for Y	X license for Y	0.03801657813909823	1
+X require for Y	X prescribe for Y	0.08516113695511053	1
+X relieve by Y	X manage with Y	0.047841403370689546	1
+X cause Y	Y precipitate by X	0.02128678949481853	1
+X hydrolyze Y	X convert Y	0.09330819318703408	1
+X contain Y	X receive Y	0.07319763367914887	1
+X respond to Y	Y decrease X	0.07247970122861165	1
+X combine with Y	X join with Y	0.08248611748230224	1
+X require Y	X treat with Y	0.09448249021143625	1
+X precede by Y	X produce Y	0.023822350186845476	1
+X accompany by Y	X associate with Y	0.055413373523429496	1
+X associate with Y	Y complicate with X	0.01915474575572075	1
+X contain Y	X make from Y	0.022831190373956308	1
+X begin with Y	X be with Y	0.0	1
+X see in Y	Y accompany by X	0.04279640479343385	1
+X control with Y	Y wipe X	0.025001940268072897	1
+X present with Y	Y be in X	0.0	1
+X lead to Y	X suggest Y	0.18812000596961195	1
+X mean Y	X involve Y	0.19228856811913758	1
+X lead to Y	X cause Y	0.32458404514137984	1
+X form from Y	X derive from Y	0.08136213448983695	1
+X reduce Y	X prescribe for Y	0.0288227699250923	1
+X begin as Y	X associate with Y	0.06676258950758232	1
+X accompany Y	Y associate with X	0.12995807862723607	1
+X indicate Y	X suggest Y	0.24364132007584374	1
+X respond to Y	Y prescribe for X	0.02727486185704331	1
+X afford Y	X give Y	0.12513828985081	1
+X order for Y	X require for Y	0.055931439159932386	1
+X indicate Y	Y present with X	0.08241375895755124	1
+X occur with Y	Y cause by X	0.22257272989260563	1
+X spread by Y	X transmit by Y	0.1179323878695704	1
+X be for Y	Y achieve with X	0.0	1
+X be in Y	Y receive X	0.0	1
+X produce by Y	Y produce X	0.11146716076355863	1
+X manufacture Y	X release Y	0.08202102768655012	1
+X characterize by Y	Y find in X	0.03037319070298877	1
